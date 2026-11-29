@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://musicofthe70s.net/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -92,13 +92,13 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/artists/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -493,6 +493,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://musicofthe70s.net/blog/genres/saturday-night-fever-soundtrack/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://musicofthe70s.net/blog/genres/yacht-rock-songs/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -746,7 +752,7 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/songs/how-deep-is-your-love/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -800,7 +806,7 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/songs/jive-talkin/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -884,7 +890,7 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/songs/night-fever/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -944,7 +950,7 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/songs/stayin-alive/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1052,7 +1058,7 @@
   </url>
   <url>
     <loc>https://musicofthe70s.net/blog/songs/you-should-be-dancing/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
