@@ -62,7 +62,7 @@ INTROS = {
     "songs": 'Each post here follows one hit single through the 70s, with the chart numbers behind it. For the biggest songs of the decade, see <a href="/blog/songs/best-songs-of-the-70s/">best songs of the 70s</a>, or browse every post below.',
     "artists": 'The bands and singers behind the decade\'s biggest records, one profile at a time. For the full chart rankings, see <a href="/blog/artists/70s-bands/">70s bands</a>, <a href="/blog/artists/70s-singers/">70s singers</a> and <a href="/blog/artists/70s-female-singers/">70s female singers</a>.',
     "years": 'One page for each year from 1970 through 1979, built from that year\'s Billboard Year-End Hot 100. Pick a year below to see its biggest songs.',
-    "trivia": 'Test what you know about 70s music, or read the stories behind it. This hub has a trivia post, a <a href="/blog/trivia/70s-music-quiz/">scored quiz</a>, an ABBA vs Queen face-off and a look at banned songs of the decade.',
+    "trivia": 'Test what you know about 70s music, or read the stories behind it. This hub has a trivia post, a <a href="/blog/trivia/70s-music-quiz/">scored quiz</a>, an ABBA vs Queen face-off and a look at banned songs of the decade. For the charts behind the questions, see <a href="/blog/songs/70s-number-one-hits/">70s number one hits</a>, <a href="/blog/songs/best-songs-of-the-70s/">70s songs</a>, <a href="/blog/artists/70s-bands/">70s bands</a> and <a href="/blog/artists/70s-singers/">70s singers</a>.',
 }
 INTRO_RE = re.compile(r'(<div class="page-intro">\s*<h1>[^<]*</h1>\s*)<p>.*?</p>', re.S)
 
