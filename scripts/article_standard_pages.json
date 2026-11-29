@@ -156,6 +156,17 @@
       "related_songs": null,
       "pillar": null
     },
+    "blog/artists/creedence-clearwater-revival-songs/index.html": {
+      "type": "band",
+      "keyword": "creedence clearwater revival songs",
+      "subject": "Creedence Clearwater Revival",
+      "secondary": [
+        "ccr songs",
+        "creedence songs"
+      ],
+      "related_songs": null,
+      "pillar": null
+    },
     "blog/artists/simon-and-garfunkel-songs/index.html": {
       "type": "band",
       "keyword": "simon and garfunkel songs",
