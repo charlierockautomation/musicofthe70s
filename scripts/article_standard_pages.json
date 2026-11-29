@@ -156,6 +156,17 @@
       "related_songs": null,
       "pillar": null
     },
+    "blog/artists/simon-and-garfunkel-songs/index.html": {
+      "type": "band",
+      "keyword": "simon and garfunkel songs",
+      "subject": "Simon & Garfunkel",
+      "secondary": [
+        "simon & garfunkel songs",
+        "best simon and garfunkel songs"
+      ],
+      "related_songs": null,
+      "pillar": null
+    },
     "blog/artists/michael-jackson-songs/index.html": {
       "type": "artist",
       "keyword": "michael jackson songs",
