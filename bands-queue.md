@@ -19,7 +19,7 @@ Each new page links down to every song story already on the site for that act, a
 | 1 | Journey | 74,000 | 4,487 | Rock | 70s-only page: 12 tracks 1975-79, 12/12 play | journey songs | LIVE |
 | 2 | AC/DC | 60,500 | 5,077 | Hard rock | 70s-only page: 16 tracks 1975-79, 16/16 play (AC/DC channel) | ac/dc songs | LIVE |
 | 3 | Simon & Garfunkel | 22,200 (songs; name 60,500) | 1,427 (name 3,756) | Folk rock | Songs volume checked 2026-11-28, above floor | simon and garfunkel songs | LIVE 2026-11-28 (762cb89) |
-| 4 | Creedence Clearwater Revival | 40,500 | 830 | Rock | 1970-72 page: 16 tracks, 16/16 play (band channel); name 110,000 is navigational, KD 53 | creedence clearwater revival songs | built, awaiting review 2026-11-29 |
+| 4 | Creedence Clearwater Revival | 40,500 | 830 | Rock | 1970-72 page: 16 tracks, 16/16 play (band channel); name 110,000 is navigational, KD 53 | creedence clearwater revival songs | LIVE 2026-11-29 (7bd8a18) |
 | 5 | Lynyrd Skynyrd | 40,500 | 2,261 | Southern rock |  | | queued |
 | 6 | Aerosmith | 33,100 | 3,492 | Hard rock |  | | queued |
 | 7 | Foreigner | 33,100 | 1,232 | Rock |  | | queued |
