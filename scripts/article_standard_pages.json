@@ -218,6 +218,23 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/genres/saturday-night-fever-soundtrack/index.html": {
+      "type": "album",
+      "keyword": "saturday night fever soundtrack",
+      "subject": "Saturday Night Fever",
+      "secondary": [
+        "saturday night fever songs",
+        "saturday night fever album"
+      ],
+      "related_songs": [
+        "/blog/songs/stayin-alive/",
+        "/blog/songs/night-fever/",
+        "/blog/songs/how-deep-is-your-love/",
+        "/blog/songs/jive-talkin/",
+        "/blog/songs/you-should-be-dancing/"
+      ],
+      "pillar": null
     }
   }
 }
