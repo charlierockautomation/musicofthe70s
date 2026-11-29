@@ -207,6 +207,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/paul-mccartney-songs/index.html": {
+      "type": "artist",
+      "keyword": "paul mccartney songs",
+      "subject": "Paul McCartney",
+      "secondary": [
+        "paul mccartney and wings songs",
+        "best paul mccartney songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
