@@ -36,6 +36,18 @@ STATIONS = {
     "rnb": ("R&amp;B", "Rhythm and blues records from across the decade, a small station with plenty of variety."),
     "prog-rock": ("Prog Rock", "Progressive and art-rock acts whose singles made the Hot 100, the smallest station."),
 }
+# Each station links to the site's playlist page for that genre (rnb has none).
+STATION_PAGES = {
+    "pop": ("/blog/genres/pop-songs-of-70s/", "1970s pop songs"),
+    "soul": ("/blog/genres/70s-soul-music/", "70s soul songs"),
+    "soft-rock": ("/blog/genres/70s-soft-rock/", "70s soft rock"),
+    "classic-rock": ("/blog/genres/70s-rock/", "70s rock songs"),
+    "disco": ("/blog/genres/disco-music-of-the-70s/", "70s disco songs"),
+    "country": ("/blog/genres/70s-country-songs/", "70s country songs"),
+    "funk": ("/blog/genres/70s-funk/", "70s funk"),
+    "hard-rock": ("/blog/genres/70s-hard-rock/", "70s hard rock"),
+    "prog-rock": ("/blog/genres/70s-progressive-rock/", "70s progressive rock"),
+}
 ORDER = ["pop", "soul", "soft-rock", "classic-rock", "disco", "country", "funk", "hard-rock", "rnb", "prog-rock"]
 ERA_NAMES = {"early-70s": "early 70s", "mid-70s": "mid 70s", "late-70s": "late 70s"}
 
@@ -65,9 +77,11 @@ def station_card(genre, rows):
     era_text = ", ".join(f"{n} {ERA_NAMES.get(k, k)}" for k, n in sorted(eras.items(), key=lambda kv: -kv[1]))
     best = sorted(rows, key=lambda r: (r["rank"], r["year"]))[:3]
     best_text = "; ".join(f"{e(r['title'])} by {e(r['artist'])} ({r['year']}, #{r['rank']})" for r in best)
+    page = STATION_PAGES.get(genre)
+    more = f'\n        <p class="sc-meta">Full list: <a href="{page[0]}">{page[1]}</a>.</p>' if page else ""
     return f'''      <div class="station-card">
         <h3>{label} Station</h3>
-        <p>{blurb}</p>
+        <p>{blurb}</p>{more}
         <p class="sc-meta">{len(rows)} songs from {min(years)} to {max(years)}, busiest in {busiest_year} ({busiest_n} songs).</p>
         <p class="sc-meta">By era: {era_text}.</p>
         <p class="sc-meta">Highest on the Year-End Hot 100: {best_text}.</p>
@@ -114,7 +128,7 @@ def build(rows):
           </tbody>
         </table>
       </div>
-      <p>For the stories behind these 70s hits, browse the <a href="/blog/years/">year-by-year charts</a>, the <a href="/blog/genres/">genre guides</a>, the <a href="/blog/artists/">artist profiles</a> and the <a href="/blog/songs/">song deep dives</a>.</p>
+      <p>For the stories behind these 70s hits, browse the <a href="/blog/years/">year-by-year charts</a>, the <a href="/blog/genres/">genre guides</a>, the <a href="/blog/artists/">artist profiles</a>, the <a href="/blog/artists/70s-singers/">70s singers</a> and the <a href="/blog/songs/">song deep dives</a>.</p>
     </section>
 '''
 
