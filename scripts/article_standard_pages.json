@@ -257,6 +257,17 @@
         "/blog/songs/you-should-be-dancing/"
       ],
       "pillar": null
+    },
+    "blog/artists/bruce-springsteen-songs/index.html": {
+      "type": "artist",
+      "keyword": "bruce springsteen songs",
+      "subject": "Bruce Springsteen",
+      "secondary": [
+        "springsteen songs",
+        "bruce springsteen hits"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
