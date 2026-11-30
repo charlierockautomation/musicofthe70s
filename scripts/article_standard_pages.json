@@ -167,6 +167,17 @@
       "related_songs": null,
       "pillar": null
     },
+    "blog/artists/elvis-presley-songs/index.html": {
+      "type": "artist",
+      "keyword": "elvis presley songs",
+      "subject": "Elvis Presley",
+      "secondary": [
+        "elvis songs",
+        "elvis presley hits"
+      ],
+      "related_songs": null,
+      "pillar": null
+    },
     "blog/artists/simon-and-garfunkel-songs/index.html": {
       "type": "band",
       "keyword": "simon and garfunkel songs",
