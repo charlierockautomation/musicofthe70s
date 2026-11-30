@@ -20,7 +20,7 @@ Each new page links down to every song story already on the site for that act, a
 | 2 | Cher | 673,000 | 44,769 | Pop | cher songs (22,200 US, AI 21,058) | LIVE 2026-11-23 (e31a7af) |
 | 3 | Paul McCartney | 673,000 | 56,636 | Pop rock | paul mccartney songs (14,800 US, AI 20,105) | LIVE 2026-11-29 (d7ed40a) |
 | 4 | Elvis Presley (70s era) | 673,000 | 47,374 | Rock and roll | elvis presley songs (60,500 US, KD 26, AI 7,718) | LIVE 2026-11-30 (b5b5770) |
-| 5 | Bruce Springsteen | 550,000 |  | Rock | | queued |
+| 5 | Bruce Springsteen | 550,000 | 30,789 | Rock | bruce springsteen songs (60,500 US, KD 29, AI 7,500) | LIVE 2026-11-30 (c52b806) |
 | 6 | Bob Dylan | 450,000 |  | Folk rock | | queued |
 | 7 | David Bowie | 450,000 |  | Glam rock | | queued |
 | 8 | John Lennon | 450,000 |  | Rock | | queued |
