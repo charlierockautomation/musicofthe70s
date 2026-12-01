@@ -870,7 +870,7 @@ def check_placement(rep, html, body, file, slug, title, desc, kw, kre, units, wc
     # would otherwise demand more uses than the 2-per-300-words ceiling allows in the prose (decision 2026-11-15).
     # The Audio Overview widget (post-template skill, 6d) is player chrome, not prose, so it is excluded too.
     no_lists = re.sub(r"<table\b.*?</table>|<ul class=\"post-full-list\"[^>]*>.*?</ul>"
-                      r"|<section class=\"audio-overview\".*?</section>", "", body, flags=re.S)
+                      r"|<div class=\"audio-card\">.*?</div>", "", body, flags=re.S)
     prose_txt = " ".join(x for _, x, _, _ in units_of(no_lists))
     pwc, phits = len(prose_txt.split()), len(kre.findall(prose_txt))
     dens = phits / pwc * 100 if pwc else 0
