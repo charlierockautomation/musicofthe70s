@@ -67,6 +67,13 @@
     }
   }
 
+  /* ---------- page Audio Overview (<audio class="page-audio">) ----------
+     The list and the audio never play together: starting a song pauses the
+     audio, and starting the audio pauses the song (see the 'play' listener). */
+  function pageAudios() { return Array.prototype.slice.call(document.querySelectorAll('audio.page-audio')); }
+  function audioPlaying() { return pageAudios().some(function (a) { return !a.paused && !a.ended; }); }
+  function pauseAudios() { pageAudios().forEach(function (a) { if (!a.paused) a.pause(); }); }
+
   /* ---------- helpers ---------- */
   function prefixOf(btn) { return btn.classList.contains('n1-play') ? 'n1' : 'ohw'; }
   function titleOf(btn) {
@@ -156,10 +163,11 @@
   }
 
   function checkWaiting() {
-    if (waiting && onScreen()) { var b = waiting; waiting = null; playBtn(b); }
+    if (waiting && !audioPlaying() && onScreen()) { var b = waiting; waiting = null; playBtn(b); }
   }
 
   function playBtn(btn) {
+    pauseAudios();
     markCurrent(btn);
     played[btn.getAttribute('data-yt')] = true;
     setCaption('Now playing: ' + titleOf(btn) + positionText(btn));
@@ -171,7 +179,7 @@
     if (!playerRow) return;
     var next = findNext(current);
     if (!next) { setCaption('End of the list.'); markCurrent(null); return; }
-    if (auto && !onScreen()) {
+    if (auto && (!onScreen() || audioPlaying())) {
       waiting = next;
       setCaption('Up next: ' + titleOf(next) + '. It starts as soon as the player is back on screen, or press Next.');
       return;
@@ -226,6 +234,7 @@
   /* Open the player under btn's row (always from the listener's click). */
   function openAt(btn) {
     closePlayer();
+    pauseAudios();
     var p = prefixOf(btn);
     var row = btn.closest('tr');
     var tr = document.createElement('tr');
@@ -303,9 +312,9 @@
         playerVars: { autoplay: 1, controls: 1, playsinline: 1, rel: 0, origin: window.location.origin },
         events: {
           // Created inside the listener's Play click, so this is user-started playback.
-          onReady: function (e) { if (e.target && e.target.playVideo) e.target.playVideo(); },
+          onReady: function (e) { if (!audioPlaying() && e.target && e.target.playVideo) e.target.playVideo(); },
           onStateChange: function (e) {
-            if (e.data === YT.PlayerState.PLAYING) errorsInRow = 0;
+            if (e.data === YT.PlayerState.PLAYING) { errorsInRow = 0; pauseAudios(); }  // song resumed from YouTube's own controls
             if (e.data === YT.PlayerState.ENDED) advance(true);
           },
           onError: function () {
@@ -322,6 +331,14 @@
   }
 
   function table0(btn) { return btn.closest('table'); }
+
+  // Audio Overview started: pause the song. 'play' does not bubble, so listen in the capture phase.
+  document.addEventListener('play', function (e) {
+    if (!e.target || !e.target.matches || !e.target.matches('audio.page-audio')) return;
+    waiting = null;
+    if (player && player.pauseVideo) { try { player.pauseVideo(); } catch (err) {} }
+    else if (playerRow) closePlayer();  // plain-iframe fallback has no API to pause, so close it
+  }, true);
 
   tables.forEach(function (table) {
     table.addEventListener('click', function (e) {

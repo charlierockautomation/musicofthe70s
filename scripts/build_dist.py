@@ -22,7 +22,7 @@ PRIVATE_DIRS = {"scripts", "sources", "functions"}
 PUBLIC_EXTS = {
     ".html", ".css", ".js", ".json", ".xml", ".txt", ".webmanifest",
     ".png", ".jpg", ".jpeg", ".webp", ".avif", ".gif", ".svg", ".ico",
-    ".woff", ".woff2", ".mp3", ".mp4",
+    ".woff", ".woff2", ".mp3", ".mp4", ".m4a",
 }
 PUBLIC_ROOT_FILES = {"_headers", "_redirects"}  # Cloudflare config files
 # Belt and braces: these must never ship, whatever the rules above say.
