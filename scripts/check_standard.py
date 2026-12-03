@@ -138,17 +138,21 @@ def strip_tags(s):
     return norm(re.sub(r"<[^>]+>", " ", s)).replace(" ,", ",").replace(" .", ".")
 
 
-ABBREV_RE = re.compile(r"\b(No|Nos|Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Vol|Inc|Co|Ltd|Mt|Ft)\.(?=\s)")
+ABBREV_RE = re.compile(r"\b(No|Nos|Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Vol|Inc|Co|Ltd|Mt|Ft|Sgt)\.(?=\s)")
+# Titles whose own punctuation must not end a sentence: (title, title with a placeholder in place of the stop).
+PROTECTED_TITLES = (("Live! Bootleg", "Live\u0002 Bootleg"), ("S.O.S. (Too Bad)", "S.O.S\u0001 (Too Bad)"))
 INITIALS_RE = re.compile(r"\b([A-Z])\.(?=\s?[A-Z]\.)")
 INITIALS2_RE = re.compile(r"\b([A-Z]\u0001\s?[A-Z])\.(?=\s[A-Z][a-z])")  # second of two initials: "B.J. Thomas"
 
 
 def split_sentences(text):
+    for title, safe in PROTECTED_TITLES:
+        text = text.replace(title, safe)
     text = ABBREV_RE.sub("\\1\u0001", text)
     text = INITIALS_RE.sub("\\1\u0001", text)
     text = INITIALS2_RE.sub("\\1\u0001", text)
     parts = re.split(r"(?<=[.!?])[\"')\]]*\s+(?=[A-Z0-9\"'(])", text)
-    return [s.replace("\u0001", ".") for s in parts if s.strip()]
+    return [s.replace("\u0001", ".").replace("\u0002", "!") for s in parts if s.strip()]
 
 
 STOPWORDS = set("a an and are as at be but by for from had has have he her his i in is it its of on or "
