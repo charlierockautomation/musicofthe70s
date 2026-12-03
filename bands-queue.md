@@ -22,7 +22,7 @@ Each new page links down to every song story already on the site for that act, a
 | 4 | Creedence Clearwater Revival | 40,500 | 830 | Rock | 1970-72 page: 16 tracks, 16/16 play (band channel); name 110,000 is navigational, KD 53 | creedence clearwater revival songs | LIVE 2026-11-29 (7bd8a18) |
 | 5 | Lynyrd Skynyrd | 40,500 (KD 10; name 201,000 navigational) | 2,045 | Southern rock | 1973-77 page: 18 tracks, 18/18 play (band channel) | lynyrd skynyrd songs | LIVE 2026-12-01 (299e924) |
 | 6 | Aerosmith | 33,100 (KD 12; name 110,000 navigational) | 3,390 | Hard rock | 1973-79 page: 20 tracks, 20/20 play (Aerosmith channel), 11 reached the Hot 100 | aerosmith songs | LIVE 2026-12-02 (0cf0d9b) |
-| 7 | Foreigner | 33,100 (KD 6; name 90,500 navigational) | 1,053 | Rock | 1977-79 page: 22 tracks, 22/22 play (Foreigner channel), 9 reached the Hot 100 | foreigner songs | built, awaiting review 2026-12-02 |
+| 7 | Foreigner | 33,100 (KD 6; name 90,500 navigational) | 1,053 | Rock | 1977-79 page: 22 tracks, 22/22 play (Foreigner channel), 9 reached the Hot 100 | foreigner songs | LIVE 2026-12-02 (1f71c19) |
 | 8 | Steely Dan | 27,100 | 3,163 | Soft rock |  | | queued |
 | 9 | Styx | 27,100 | 1,778 | Rock |  | | queued |
 | 10 | Van Halen | 27,100 | 3,225 | Hard rock |  | | queued |
