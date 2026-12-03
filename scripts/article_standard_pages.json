@@ -290,6 +290,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/foreigner-songs/index.html": {
+      "type": "band",
+      "keyword": "foreigner songs",
+      "subject": "Foreigner",
+      "secondary": [
+        "foreigner greatest hits",
+        "best foreigner songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
