@@ -312,6 +312,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/styx-songs/index.html": {
+      "type": "band",
+      "keyword": "styx songs",
+      "subject": "Styx",
+      "secondary": [
+        "styx greatest hits",
+        "best styx songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
