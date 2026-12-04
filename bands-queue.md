@@ -23,7 +23,7 @@ Each new page links down to every song story already on the site for that act, a
 | 5 | Lynyrd Skynyrd | 40,500 (KD 10; name 201,000 navigational) | 2,045 | Southern rock | 1973-77 page: 18 tracks, 18/18 play (band channel) | lynyrd skynyrd songs | LIVE 2026-12-01 (299e924) |
 | 6 | Aerosmith | 33,100 (KD 12; name 110,000 navigational) | 3,390 | Hard rock | 1973-79 page: 20 tracks, 20/20 play (Aerosmith channel), 11 reached the Hot 100 | aerosmith songs | LIVE 2026-12-02 (0cf0d9b) |
 | 7 | Foreigner | 33,100 (KD 6; name 90,500 navigational) | 1,053 | Rock | 1977-79 page: 22 tracks, 22/22 play (Foreigner channel), 9 reached the Hot 100 | foreigner songs | LIVE 2026-12-02 (1f71c19) |
-| 8 | Steely Dan | 27,100 (KD 13; name 90,500 navigational) | 3,163 | Soft rock | 1972-78 page: 24 tracks, 24/24 play (Steely Dan channel), 13 reached the Hot 100 | steely dan songs | BUILT 2026-12-03, local preview only, awaiting Charlie's go-ahead and youtube_status run |
+| 8 | Steely Dan | 27,100 (KD 13; name 90,500 navigational) | 3,163 | Soft rock | 1972-78 page: 24 tracks, 24/24 play (Steely Dan channel), 13 reached the Hot 100 | steely dan songs | LIVE 2026-12-03 (859bb1c) |
 | 9 | Styx | 27,100 | 1,778 | Rock |  | | queued |
 | 10 | Van Halen | 27,100 | 3,225 | Hard rock |  | | queued |
 | 11 | ZZ Top | 27,100 | 1,848 | Southern rock |  | | queued |
