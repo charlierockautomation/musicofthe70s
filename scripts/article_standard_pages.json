@@ -301,6 +301,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/steely-dan-songs/index.html": {
+      "type": "band",
+      "keyword": "steely dan songs",
+      "subject": "Steely Dan",
+      "secondary": [
+        "steely dan greatest hits",
+        "steely dan best songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
