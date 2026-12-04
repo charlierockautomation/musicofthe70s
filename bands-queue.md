@@ -25,7 +25,7 @@ Each new page links down to every song story already on the site for that act, a
 | 7 | Foreigner | 33,100 (KD 6; name 90,500 navigational) | 1,053 | Rock | 1977-79 page: 22 tracks, 22/22 play (Foreigner channel), 9 reached the Hot 100 | foreigner songs | LIVE 2026-12-02 (1f71c19) |
 | 8 | Steely Dan | 27,100 (KD 13; name 90,500 navigational) | 3,163 | Soft rock | 1972-78 page: 24 tracks, 24/24 play (Steely Dan channel), 13 reached the Hot 100 | steely dan songs | LIVE 2026-12-03 (859bb1c) |
 | 9 | Styx | 27,100 (KD 10; name 60,500 navigational) | 1,658 | Rock | 1972-79 page: 22 tracks, 22/22 play (STYX channel), 11 reached the Hot 100, Babe No. 1 | styx songs | LIVE 2026-12-03 (29a53ee) |
-| 10 | Van Halen | 27,100 | 3,225 | Hard rock |  | | queued |
+| 10 | Van Halen | 27,100 (KD 15; name 110,000 navigational) | 3,066 | Hard rock | 1978-79 page: 21 tracks, 21/21 play (Van Halen channel, 2015 Remaster uploads), 4 reached the Hot 100, Dance the Night Away No. 15 | van halen songs | built, awaiting review 2026-12-04 |
 | 11 | ZZ Top | 27,100 | 1,848 | Southern rock |  | | queued |
 | 12 | Boston | 27,100 | 2,026 | Rock | Check name | | queued |
 | 13 | Heart | 27,100 |  | Rock | Check name | | queued |

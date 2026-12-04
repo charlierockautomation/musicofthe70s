@@ -323,6 +323,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/van-halen-songs/index.html": {
+      "type": "band",
+      "keyword": "van halen songs",
+      "subject": "Van Halen",
+      "secondary": [
+        "van halen best songs",
+        "van halen hits"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
