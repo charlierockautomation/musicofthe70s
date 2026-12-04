@@ -52,6 +52,7 @@ Sitemap: https://musicofthe70s.net/sitemap.xml
 - [Top Songs of 1970: The Billboard Year-End Hot 100 Countdown](https://musicofthe70s.net/blog/years/top-songs-of-1970/): See the top songs of 1970 from Billboard's Year-End Hot 100: Simon & Garfunkel's number one hit, the Jackson 5's record year, and the full top 20.
 
 ## Artists
+- [Van Halen Songs: 21 Tracks to Play](https://musicofthe70s.net/blog/artists/van-halen-songs/): Van Halen songs from 1978 and 1979, Runnin&#x27; with the Devil to Beautiful Girls: 21 tracks with Hot 100 peaks and one player.
 - [Steely Dan Songs: 24 Tracks to Play](https://musicofthe70s.net/blog/artists/steely-dan-songs/): Steely Dan songs from 1972 to 1978, Do It Again to FM (No Static at All): 24 tracks with Hot 100 peaks and one player.
 - [Styx Songs: 22 Tracks to Play](https://musicofthe70s.net/blog/artists/styx-songs/): Styx songs from 1972 to 1979, Best Thing to Babe: 22 tracks with Hot 100 peaks and one player.
 - [Aerosmith Songs: 20 Tracks to Play](https://musicofthe70s.net/blog/artists/aerosmith-songs/): Aerosmith songs from 1973 to 1979, Dream On to Remember (Walking in the Sand): 20 tracks with Hot 100 peaks and one player.
@@ -205,7 +206,6 @@ Sitemap: https://musicofthe70s.net/sitemap.xml
 - [Hotel California: What It Really Means (And What It Doesn't)](https://musicofthe70s.net/blog/songs/hotel-california/): Discover the real story behind Hotel California: what Don Henley actually says it means, and why the Satanism theories are wrong.
 - [Bohemian Rhapsody: The Song Nobody Wanted to Release](https://musicofthe70s.net/blog/songs/bohemian-rhapsody/): Discover the real story behind Bohemian Rhapsody: the label that refused it, the DJ who leaked it, and the four hours that made the video.
 - [Don McLean American Pie: The Real Story Behind It](https://musicofthe70s.net/blog/songs/don-mclean-american-pie/): Discover the real story behind Don McLean American Pie: the 1959 plane crash, the joke he told for decades, and what he finally revealed.
-- [70s Songs: The 100 Biggest Hits by Year-End Chart](https://musicofthe70s.net/blog/songs/best-songs-of-the-70s/): 70s songs ranked by the Billboard year-end chart: the 100 biggest hits from 1970 to 1979, plus every song story and playlist on this site.
 
 ## Trivia
 - [December 3 in Music History: The 1970s Number Ones](https://musicofthe70s.net/blog/trivia/december-3-in-music-history/): December 3 in music history: the Hot 100 number one for that week in every year of the 1970s, from The Partridge Family to Barbra Streisand. Play all ten.
