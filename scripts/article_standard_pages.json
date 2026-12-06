@@ -345,6 +345,18 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/boston-songs/index.html": {
+      "type": "band",
+      "keyword": "boston songs",
+      "subject": "Boston",
+      "secondary": [
+        "boston band songs",
+        "boston songs list",
+        "best boston songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
