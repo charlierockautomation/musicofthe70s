@@ -74,8 +74,9 @@ def site_ids():
                 ids.setdefault(v["youtube_id"], set()).add("page")
     pages = glob.glob(os.path.join(ROOT, "**", "*.html"), recursive=True)
     for path in pages:
-        if os.sep + ".git" + os.sep in path:
-            continue
+        rel = os.path.relpath(path, ROOT)
+        if any(part.startswith(".") for part in rel.split(os.sep)):
+            continue  # .git, .base, .claude, .serena: working files, never published (dist/ only ships tracked web files)
         with open(path, encoding="utf-8") as f:
             text = f.read()
             for vid in EMBED_RE.findall(text) + BUTTON_RE.findall(text):
