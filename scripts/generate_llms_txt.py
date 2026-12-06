@@ -37,7 +37,7 @@ BLOG_DIR = REPO_ROOT / "blog"
 PAGES_DIR = REPO_ROOT / "pages"
 LLMS_TXT = REPO_ROOT / "llms.txt"
 
-MAX_TOTAL_ENTRIES = 200
+MAX_TOTAL_ENTRIES = 400
 
 # Tool pages to include, in the fixed set the site actually ships.
 # rock-trivia-game.html exists on disk but was explicitly not shipped
