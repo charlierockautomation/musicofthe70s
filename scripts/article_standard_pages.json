@@ -334,6 +334,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/zz-top-songs/index.html": {
+      "type": "band",
+      "keyword": "zz top songs",
+      "subject": "ZZ Top",
+      "secondary": [
+        "best zz top songs",
+        "zz top hits"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
