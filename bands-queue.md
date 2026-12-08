@@ -28,7 +28,7 @@ Each new page links down to every song story already on the site for that act, a
 | 10 | Van Halen | 27,100 (KD 15; name 110,000 navigational) | 3,066 | Hard rock | 1978-79 page: 21 tracks, 21/21 play (Van Halen channel, 2015 Remaster uploads), 4 reached the Hot 100, Dance the Night Away No. 15 | van halen songs | LIVE 2026-12-04 (74a5665) |
 | 11 | ZZ Top | 27,100 (KD 8; name 165,000 navigational) | 1,848 | Southern rock | 1971-79 page: 34 tracks, 34/34 play (ZZ Top channel, 2003-2019 Remaster uploads where present), 7 reached the Hot 100, Tush No. 20 | zz top songs | LIVE 2026-12-06 (5cea35f) |
 | 12 | Boston | 27,100 | 2,026 | Rock | Focus "boston songs" (33,100 US, KD 28, AI 1,736; name 823,000 KD 97) | 1976-78 page: 15 tracks, 15/15 play (BOSTON channel), 6 reached the Hot 100, Don't Look Back No. 4 | boston songs | LIVE 2026-12-06 (1680856) |
-| 13 | Heart | 27,100 |  | Rock | Check name | | queued |
+| 13 | Heart | 27,100 (KD 27; US/CA/UK 27,100 / 2,400 / 3,600) | 18,356 | Rock | Name check passed 2026-12-08 (SERP is all about the band). 1975-78 page: 34 tracks, 34/34 play (Heart channel), 9 reached the Hot 100, Magic Man No. 9 | heart songs | LIVE 2026-12-08 (25f419e) |
 | 14 | Doobie Brothers | 22,200 | 860 | Rock |  | | queued |
 | 15 | Hall & Oates | 22,200 (KD 37; name 74,000 navigational) | 1,321 | Pop, soul | 1972-79 page: 36 tracks, 36/36 play (Daryl Hall & John Oates channel), 9 reached the Hot 100, Rich Girl No. 1 | hall and oates songs | LIVE 2026-12-08 (b1c7a0c) |
 | 16 | REO Speedwagon | 22,200 | 624 | Rock |  | | queued |
