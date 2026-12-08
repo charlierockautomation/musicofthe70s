@@ -380,6 +380,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/bread-songs/index.html": {
+      "type": "band",
+      "keyword": "bread songs",
+      "subject": "Bread",
+      "secondary": [
+        "bread band songs",
+        "songs by bread"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
