@@ -369,6 +369,17 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/heart-songs/index.html": {
+      "type": "band",
+      "keyword": "heart songs",
+      "subject": "Heart",
+      "secondary": [
+        "heart band songs",
+        "best heart songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
