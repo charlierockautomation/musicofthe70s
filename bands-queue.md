@@ -32,7 +32,7 @@ Each new page links down to every song story already on the site for that act, a
 | 14 | Doobie Brothers | 22,200 | 860 | Rock |  | | queued |
 | 15 | Hall & Oates | 22,200 (KD 37; name 74,000 navigational) | 1,321 | Pop, soul | 1972-79 page: 36 tracks, 36/36 play (Daryl Hall & John Oates channel), 9 reached the Hot 100, Rich Girl No. 1 | hall and oates songs | LIVE 2026-12-08 (b1c7a0c) |
 | 16 | REO Speedwagon | 22,200 | 624 | Rock |  | | queued |
-| 17 | Bread | 22,200 |  | Soft rock | Check name | | queued |
+| 17 | Bread | 22,200 (KD 11; US/CA/UK 22,200 / 1,300 / 2,400) | 1,884 | Soft rock | Name check passed 2026-12-08 (SERP is all about the band). 1970-77 page: 17 tracks, 17/17 play (Bread - Topic, one Rhino), 13 reached the Hot 100, Make It with You No. 1 | bread songs | LIVE 2026-12-08 (5bc6874) |
 | 18 | Kiss | 22,200 |  | Hard rock | Check name | | queued |
 | 19 | Rush | 22,200 |  | Prog rock | Check name | | queued |
 | 20 | Allman Brothers Band | 18,100 | 1,047 | Southern rock |  | | queued |
