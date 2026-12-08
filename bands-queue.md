@@ -30,7 +30,7 @@ Each new page links down to every song story already on the site for that act, a
 | 12 | Boston | 27,100 | 2,026 | Rock | Focus "boston songs" (33,100 US, KD 28, AI 1,736; name 823,000 KD 97) | 1976-78 page: 15 tracks, 15/15 play (BOSTON channel), 6 reached the Hot 100, Don't Look Back No. 4 | boston songs | LIVE 2026-12-06 (1680856) |
 | 13 | Heart | 27,100 |  | Rock | Check name | | queued |
 | 14 | Doobie Brothers | 22,200 | 860 | Rock |  | | queued |
-| 15 | Hall & Oates | 22,200 | 1,268 | Pop, soul |  | | queued |
+| 15 | Hall & Oates | 22,200 (KD 37; name 74,000 navigational) | 1,321 | Pop, soul | 1972-79 page: 36 tracks, 36/36 play (Daryl Hall & John Oates channel), 9 reached the Hot 100, Rich Girl No. 1 | hall and oates songs | LIVE 2026-12-08 (b1c7a0c) |
 | 16 | REO Speedwagon | 22,200 | 624 | Rock |  | | queued |
 | 17 | Bread | 22,200 |  | Soft rock | Check name | | queued |
 | 18 | Kiss | 22,200 |  | Hard rock | Check name | | queued |
