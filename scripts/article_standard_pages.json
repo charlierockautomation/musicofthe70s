@@ -357,6 +357,18 @@
       ],
       "related_songs": null,
       "pillar": null
+    },
+    "blog/artists/hall-and-oates-songs/index.html": {
+      "type": "band",
+      "keyword": "hall and oates songs",
+      "subject": "Hall & Oates",
+      "secondary": [
+        "hall & oates songs",
+        "best hall and oates songs",
+        "daryl hall and john oates songs"
+      ],
+      "related_songs": null,
+      "pillar": null
     }
   }
 }
