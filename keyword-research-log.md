@@ -36,6 +36,7 @@
 | 2026-11-09 | B11 Chicago (variant) | chicago band songs | ~260 clickstream | | | | retired as focus keyword |
 | 2026-12-09 | bands-queue 18 Kiss /blog/artists/kiss-songs/ | kiss songs | 18,100 | 1,000 | 1,600 | 10,447 | confirmed focus keyword; name check passed (SERP all band content; CA/UK supplied by Charlie); name "kiss" 368,000 US navigational |
 | 2026-12-09 | bands-queue 18 Kiss (variant) | kiss band songs | 1,300 | 590 | 880 | 57 | secondary only |
+| 2026-12-09 | bands-queue 19 Rush /blog/artists/rush-songs/ | rush songs | 22,200 | 2,900 | 1,900 | 6,929 | confirmed focus keyword; name check passed (SERP all band content) |
 
 ---
 
