@@ -402,6 +402,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/rush-songs/index.html": {
+      "type": "band",
+      "keyword": "rush songs",
+      "subject": "Rush",
+      "secondary": [
+        "rush band songs",
+        "songs by rush"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
