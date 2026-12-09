@@ -391,6 +391,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/kiss-songs/index.html": {
+      "type": "band",
+      "keyword": "kiss songs",
+      "subject": "Kiss",
+      "secondary": [
+        "kiss band songs",
+        "songs by kiss"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
