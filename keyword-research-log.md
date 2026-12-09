@@ -34,6 +34,8 @@
 | 2026-11-09 | B12 ELO (variant) | electric light orchestra songs | ~310 clickstream | | | | kept second in title/H1 |
 | 2026-11-09 | B11 Chicago /blog/artists/chicago-band-songs/ | chicago songs | ~2,840 clickstream (40,500 combined w/ variant, KD 13; mixed intent: city, musical) | | | | confirmed focus keyword; title + H1 lead "Chicago Songs", "the band" early, URL unchanged |
 | 2026-11-09 | B11 Chicago (variant) | chicago band songs | ~260 clickstream | | | | retired as focus keyword |
+| 2026-12-09 | bands-queue 18 Kiss /blog/artists/kiss-songs/ | kiss songs | 18,100 | 1,000 | 1,600 | 10,447 | confirmed focus keyword; name check passed (SERP all band content; CA/UK supplied by Charlie); name "kiss" 368,000 US navigational |
+| 2026-12-09 | bands-queue 18 Kiss (variant) | kiss band songs | 1,300 | 590 | 880 | 57 | secondary only |
 
 ---
 
