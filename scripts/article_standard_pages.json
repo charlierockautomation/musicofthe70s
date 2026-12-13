@@ -413,6 +413,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/allman-brothers-songs/index.html": {
+      "type": "band",
+      "keyword": "allman brothers songs",
+      "subject": "Allman Brothers",
+      "secondary": [
+        "allman brothers band songs",
+        "best allman brothers songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
