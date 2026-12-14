@@ -446,6 +446,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/black-sabbath-songs/index.html": {
+      "type": "band",
+      "keyword": "black sabbath songs",
+      "subject": "Black Sabbath",
+      "secondary": [
+        "best black sabbath songs",
+        "black sabbath greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
