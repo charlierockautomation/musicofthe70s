@@ -424,6 +424,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/bad-company-songs/index.html": {
+      "type": "band",
+      "keyword": "bad company songs",
+      "subject": "Bad Company",
+      "secondary": [
+        "bad company band songs",
+        "best bad company songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
