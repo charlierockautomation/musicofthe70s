@@ -33,6 +33,8 @@
 | 2026-12-09 | bands-queue 18 Kiss /blog/artists/kiss-songs/ | kiss songs | 18,100 | 1,000 | 1,600 | 10,447 | confirmed focus keyword; name check passed (SERP all band content; CA/UK supplied by Charlie); name "kiss" 368,000 US navigational |
 | 2026-12-09 | bands-queue 18 Kiss (variant) | kiss band songs | 1,300 | 590 | 880 | 57 | secondary only |
 | 2026-12-09 | bands-queue 19 Rush /blog/artists/rush-songs/ | rush songs | 22,200 | 2,900 | 1,900 | 6,929 | confirmed focus keyword; name check passed (SERP all band content) |
+| 2026-12-16 | bands-queue 25 Temptations /blog/artists/temptations-songs/ | temptations songs | 18,100 | 260 | 1,900 | 1,865 | confirmed focus keyword; KD 20; name "the temptations" 74,000 US navigational |
+| 2026-12-16 | bands-queue 25 Temptations (variant) | the temptations songs | 2,400 | 390 | 1,300 | 1,865 | secondary only; KD 19 |
 
 ---
 

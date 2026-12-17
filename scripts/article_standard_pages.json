@@ -468,6 +468,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/temptations-songs/index.html": {
+      "type": "band",
+      "keyword": "temptations songs",
+      "subject": "The Temptations",
+      "secondary": [
+        "the temptations songs",
+        "best temptations songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
