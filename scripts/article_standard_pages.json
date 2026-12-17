@@ -479,6 +479,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/america-songs/index.html": {
+      "type": "band",
+      "keyword": "america songs",
+      "subject": "America",
+      "secondary": [
+        "america band songs",
+        "best america songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
