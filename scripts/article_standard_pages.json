@@ -457,6 +457,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/marshall-tucker-band-songs/index.html": {
+      "type": "band",
+      "keyword": "marshall tucker band songs",
+      "subject": "The Marshall Tucker Band",
+      "secondary": [
+        "marshall tucker songs",
+        "best marshall tucker band songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
