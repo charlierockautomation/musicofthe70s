@@ -330,3 +330,10 @@ Charlie specified the focus keyword directly: `al green let's stay together` (ar
 
 Content-gap check via WebSearch: current top results (Wikipedia, Songfacts, Stereogum, Ultimate Classic Rock) all circle the same three anecdotes (~15-min lyric, 100-plus takes, winos on the studio floor) and none corrects the near-universal "nine weeks at #1" error (soul chart, not Hot 100 — this site's own `year_end_hot100.json` fun_fact repeats it). Post built around that correction plus the second-life arc. All facts independently verified (Wikipedia, Stereogum, LOC National Recording Registry PDF) or pulled from the site's own Billboard weekly/year-end JSON; none invented. Grammy Hall of Fame year (1999) and Rolling Stone rank (#60, 2004 list) sourced from Wikipedia and stated with that scope.
 
+## Pruned 2026-12-16 from the Pull Log (early Master Plan rows)
+
+| 2026-11-08 | (setup session, no pulls; plan volumes: DataForSEO Labs US Sep 2026, AI Oct 2026) | | | | | | |
+| 2026-11-09 | B12 ELO /blog/artists/electric-light-orchestra-songs/ | elo songs | ~1,290 clickstream (22,200 combined w/ variant, KD 19) | | | | confirmed focus keyword; title + H1 lead "ELO Songs", URL unchanged |
+| 2026-11-09 | B12 ELO (variant) | electric light orchestra songs | ~310 clickstream | | | | kept second in title/H1 |
+| 2026-11-09 | B11 Chicago /blog/artists/chicago-band-songs/ | chicago songs | ~2,840 clickstream (40,500 combined w/ variant, KD 13; mixed intent: city, musical) | | | | confirmed focus keyword; title + H1 lead "Chicago Songs", "the band" early, URL unchanged |
+
