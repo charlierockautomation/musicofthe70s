@@ -512,6 +512,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/cheap-trick-songs/index.html": {
+      "type": "band",
+      "keyword": "cheap trick songs",
+      "subject": "Cheap Trick",
+      "secondary": [
+        "cheap trick band songs",
+        "cheap trick greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }

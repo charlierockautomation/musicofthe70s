@@ -140,7 +140,8 @@ def strip_tags(s):
 
 ABBREV_RE = re.compile(r"\b(No|Nos|Mr|Mrs|Ms|Dr|St|Jr|Sr|vs|Vol|Inc|Co|Ltd|Mt|Ft|Sgt)\.(?=\s)")
 # Titles whose own punctuation must not end a sentence: (title, title with a placeholder in place of the stop).
-PROTECTED_TITLES = (("Live! Bootleg", "Live\u0002 Bootleg"), ("S.O.S. (Too Bad)", "S.O.S\u0001 (Too Bad)"))
+PROTECTED_TITLES = (("Live! Bootleg", "Live\u0002 Bootleg"), ("S.O.S. (Too Bad)", "S.O.S\u0001 (Too Bad)"),
+                   ("Bun E. Carlos", "Bun E\u0001 Carlos"))
 INITIALS_RE = re.compile(r"\b([A-Z])\.(?=\s?[A-Z]\.)")
 INITIALS2_RE = re.compile(r"\b([A-Z]\u0001\s?[A-Z])\.(?=\s[A-Z][a-z])")  # second of two initials: "B.J. Thomas"
 
