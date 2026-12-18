@@ -501,6 +501,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/crosby-stills-and-nash-songs/index.html": {
+      "type": "band",
+      "keyword": "crosby, stills and nash songs",
+      "subject": "Crosby, Stills & Nash",
+      "secondary": [
+        "crosby stills nash and young songs",
+        "csny songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
