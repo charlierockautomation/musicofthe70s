@@ -490,6 +490,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/the-who-songs/index.html": {
+      "type": "band",
+      "keyword": "the who songs",
+      "subject": "The Who",
+      "secondary": [
+        "the who band songs",
+        "best the who songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
