@@ -534,6 +534,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/little-river-band-songs/index.html": {
+      "type": "band",
+      "keyword": "little river band songs",
+      "subject": "Little River Band",
+      "secondary": [
+        "little river band greatest hits",
+        "best little river band songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
