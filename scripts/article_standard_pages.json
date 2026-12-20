@@ -523,6 +523,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/kool-and-the-gang-songs/index.html": {
+      "type": "band",
+      "keyword": "kool and the gang songs",
+      "subject": "Kool & the Gang",
+      "secondary": [
+        "kool & the gang songs",
+        "kool and the gang greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
