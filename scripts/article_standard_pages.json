@@ -545,6 +545,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/steve-miller-band-songs/index.html": {
+      "type": "band",
+      "keyword": "steve miller band songs",
+      "subject": "Steve Miller Band",
+      "secondary": [
+        "steve miller songs",
+        "steve miller band greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
