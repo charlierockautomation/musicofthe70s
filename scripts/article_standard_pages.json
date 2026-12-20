@@ -556,6 +556,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/blondie-songs/index.html": {
+      "type": "band",
+      "keyword": "blondie songs",
+      "subject": "Blondie",
+      "secondary": [
+        "blondie band songs",
+        "blondie greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
