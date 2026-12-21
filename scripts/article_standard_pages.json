@@ -589,6 +589,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/isley-brothers-songs/index.html": {
+      "type": "band",
+      "keyword": "isley brothers songs",
+      "subject": "Isley Brothers",
+      "secondary": [
+        "the isley brothers songs",
+        "isley brothers greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
