@@ -43,6 +43,17 @@
    "published": "2026-11-09"
   },
   {
+   "url": "https://musicofthe70s.net/blog/artists/deep-purple-songs/",
+   "feed": "70s-artists",
+   "title": "Deep Purple Songs of the 70s: 55 Tracks You Can Play in One List",
+   "description": "Deep Purple songs from 1970 to 1975, Black Night to You Keep On Moving: 55 tracks with chart results and one player.",
+   "image": "https://musicofthe70s.net/pins/deep-purple-songs.jpg",
+   "bytes": 233535,
+   "release": "2026-12-22",
+   "kind": "new",
+   "published": "2026-12-21"
+  },
+  {
    "url": "https://musicofthe70s.net/blog/artists/toto-songs/",
    "feed": "70s-artists",
    "title": "Toto Songs of the 70s: 18 Tracks You Can Play in One List",
@@ -63,17 +74,6 @@
    "release": "2026-12-22",
    "kind": "backlog",
    "published": "2026-11-21"
-  },
-  {
-   "url": "https://musicofthe70s.net/blog/songs/70s-slow-songs/",
-   "feed": "70s-songs",
-   "title": "70s Slow Songs: 30 Ballads to Play Start to Finish",
-   "description": "70s slow songs: 30 chart-checked ballads from 1970 to 1979, from Bridge Over Troubled Water to Dust in the Wind, with a player that runs the whole list.",
-   "image": "https://musicofthe70s.net/pins/70s-slow-songs.jpg",
-   "bytes": 253061,
-   "release": "2026-12-22",
-   "kind": "backlog",
-   "published": "2026-10-25"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/little-river-band-songs/",
@@ -98,15 +98,15 @@
    "published": "2026-10-10"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-road-trip-songs/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-slow-songs/",
    "feed": "70s-songs",
-   "title": "70s Road Trip Songs: 30 Tracks for the Open Road",
-   "description": "70s road trip songs: 30 chart-checked tracks from 1970 to 1979, from Country Roads to Radar Love, with a player that runs the whole list.",
-   "image": "https://musicofthe70s.net/pins/70s-road-trip-songs.jpg",
-   "bytes": 237830,
+   "title": "70s Slow Songs: 30 Ballads to Play Start to Finish",
+   "description": "70s slow songs: 30 chart-checked ballads from 1970 to 1979, from Bridge Over Troubled Water to Dust in the Wind, with a player that runs the whole list.",
+   "image": "https://musicofthe70s.net/pins/70s-slow-songs.jpg",
+   "bytes": 253061,
    "release": "2026-12-23",
    "kind": "backlog",
-   "published": "2026-10-24"
+   "published": "2026-10-25"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/kool-and-the-gang-songs/",
@@ -131,12 +131,12 @@
    "published": "2026-08-27"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-party-songs/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-road-trip-songs/",
    "feed": "70s-songs",
-   "title": "70s Party Songs: 30 Dance Floor Hits You Can Play Here",
-   "description": "70s party songs: 30 chart-verified dance floor hits from 1970 to 1979, with the story behind each and a player that runs the whole list.",
-   "image": "https://musicofthe70s.net/pins/70s-party-songs.jpg",
-   "bytes": 276803,
+   "title": "70s Road Trip Songs: 30 Tracks for the Open Road",
+   "description": "70s road trip songs: 30 chart-checked tracks from 1970 to 1979, from Country Roads to Radar Love, with a player that runs the whole list.",
+   "image": "https://musicofthe70s.net/pins/70s-road-trip-songs.jpg",
+   "bytes": 237830,
    "release": "2026-12-24",
    "kind": "backlog",
    "published": "2026-10-24"
@@ -164,12 +164,12 @@
    "published": "2026-08-23"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-dance-songs/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-party-songs/",
    "feed": "70s-songs",
-   "title": "70s Dance Songs: 30 Tracks Built for the Floor",
-   "description": "70s dance songs: 30 chart-checked tracks from 1970 to 1979, from Night Fever to Dancing Queen, with a player that runs the whole list.",
-   "image": "https://musicofthe70s.net/pins/70s-dance-songs.jpg",
-   "bytes": 253733,
+   "title": "70s Party Songs: 30 Dance Floor Hits You Can Play Here",
+   "description": "70s party songs: 30 chart-verified dance floor hits from 1970 to 1979, with the story behind each and a player that runs the whole list.",
+   "image": "https://musicofthe70s.net/pins/70s-party-songs.jpg",
+   "bytes": 276803,
    "release": "2026-12-25",
    "kind": "backlog",
    "published": "2026-10-24"
@@ -197,15 +197,15 @@
    "published": "2026-10-26"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/go-your-own-way/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-dance-songs/",
    "feed": "70s-songs",
-   "title": "Go Your Own Way: Buckingham's Breakup Song Explained",
-   "description": "Go Your Own Way by Fleetwood Mac: Lindsey Buckingham's breakup song, the Rumours recording, the No. 10 peak, the Nicks lyric fight and the covers.",
-   "image": "https://musicofthe70s.net/pins/go-your-own-way.jpg",
-   "bytes": 210425,
+   "title": "70s Dance Songs: 30 Tracks Built for the Floor",
+   "description": "70s dance songs: 30 chart-checked tracks from 1970 to 1979, from Night Fever to Dancing Queen, with a player that runs the whole list.",
+   "image": "https://musicofthe70s.net/pins/70s-dance-songs.jpg",
+   "bytes": 253733,
    "release": "2026-12-26",
    "kind": "backlog",
-   "published": "2026-10-23"
+   "published": "2026-10-24"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/crosby-stills-and-nash-songs/",
@@ -230,12 +230,12 @@
    "published": "2026-08-21"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-love-songs/",
+   "url": "https://musicofthe70s.net/blog/songs/go-your-own-way/",
    "feed": "70s-songs",
-   "title": "70s Love Songs: 30 Classics You Can Play Right Here",
-   "description": "70s love songs: 30 chart-verified classics from 1970 to 1979, with the story behind each and a player that runs the whole list.",
-   "image": "https://musicofthe70s.net/pins/70s-love-songs.jpg",
-   "bytes": 224663,
+   "title": "Go Your Own Way: Buckingham's Breakup Song Explained",
+   "description": "Go Your Own Way by Fleetwood Mac: Lindsey Buckingham's breakup song, the Rumours recording, the No. 10 peak, the Nicks lyric fight and the covers.",
+   "image": "https://musicofthe70s.net/pins/go-your-own-way.jpg",
+   "bytes": 210425,
    "release": "2026-12-27",
    "kind": "backlog",
    "published": "2026-10-23"
@@ -263,15 +263,15 @@
    "published": "2026-08-16"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/mandy-barry-manilow/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-love-songs/",
    "feed": "70s-songs",
-   "title": "Mandy Barry Manilow: The Song That Began as Brandy",
-   "description": "Mandy Barry Manilow: how Brandy became his first No. 1, the Clive Davis rewrite, the chart peaks and the Westlife cover that topped the UK in 2003.",
-   "image": "https://musicofthe70s.net/pins/mandy-barry-manilow.jpg",
-   "bytes": 242061,
+   "title": "70s Love Songs: 30 Classics You Can Play Right Here",
+   "description": "70s love songs: 30 chart-verified classics from 1970 to 1979, with the story behind each and a player that runs the whole list.",
+   "image": "https://musicofthe70s.net/pins/70s-love-songs.jpg",
+   "bytes": 224663,
    "release": "2026-12-28",
    "kind": "backlog",
-   "published": "2026-10-22"
+   "published": "2026-10-23"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/temptations-songs/",
@@ -296,12 +296,12 @@
    "published": "2026-08-16"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/ill-be-there-jackson-5/",
+   "url": "https://musicofthe70s.net/blog/songs/mandy-barry-manilow/",
    "feed": "70s-songs",
-   "title": "I'll Be There Jackson 5: Five Weeks at No. 1 in 1970",
-   "description": "I'll Be There Jackson 5: five weeks at No. 1 in 1970, Michael and Jermaine on lead, the chart peaks and Mariah Carey's 1992 No. 1 cover.",
-   "image": "https://musicofthe70s.net/pins/ill-be-there-jackson-5.jpg",
-   "bytes": 242476,
+   "title": "Mandy Barry Manilow: The Song That Began as Brandy",
+   "description": "Mandy Barry Manilow: how Brandy became his first No. 1, the Clive Davis rewrite, the chart peaks and the Westlife cover that topped the UK in 2003.",
+   "image": "https://musicofthe70s.net/pins/mandy-barry-manilow.jpg",
+   "bytes": 242061,
    "release": "2026-12-29",
    "kind": "backlog",
    "published": "2026-10-22"
@@ -329,12 +329,12 @@
    "published": "2026-08-15"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/boogie-wonderland/",
+   "url": "https://musicofthe70s.net/blog/songs/ill-be-there-jackson-5/",
    "feed": "70s-songs",
-   "title": "Boogie Wonderland: The Song Behind the Disco Dance Floor",
-   "description": "Boogie Wonderland by Earth, Wind & Fire and The Emotions: the Allee Willis lyric, the No. 6 peak, the Grammy and the 1996 hit built on it.",
-   "image": "https://musicofthe70s.net/pins/boogie-wonderland.jpg",
-   "bytes": 249266,
+   "title": "I'll Be There Jackson 5: Five Weeks at No. 1 in 1970",
+   "description": "I'll Be There Jackson 5: five weeks at No. 1 in 1970, Michael and Jermaine on lead, the chart peaks and Mariah Carey's 1992 No. 1 cover.",
+   "image": "https://musicofthe70s.net/pins/ill-be-there-jackson-5.jpg",
+   "bytes": 242476,
    "release": "2026-12-30",
    "kind": "backlog",
    "published": "2026-10-22"
@@ -362,12 +362,12 @@
    "published": "2026-08-15"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/annies-song/",
+   "url": "https://musicofthe70s.net/blog/songs/boogie-wonderland/",
    "feed": "70s-songs",
-   "title": "Annie's Song: John Denver's Ski-Lift Love Song",
-   "description": "Annie's Song by John Denver: written in about ten minutes on an Aspen ski lift, two weeks at No. 1 in 1974, its chart peaks and the covers.",
-   "image": "https://musicofthe70s.net/pins/annies-song.jpg",
-   "bytes": 204098,
+   "title": "Boogie Wonderland: The Song Behind the Disco Dance Floor",
+   "description": "Boogie Wonderland by Earth, Wind & Fire and The Emotions: the Allee Willis lyric, the No. 6 peak, the Grammy and the 1996 hit built on it.",
+   "image": "https://musicofthe70s.net/pins/boogie-wonderland.jpg",
+   "bytes": 249266,
    "release": "2026-12-31",
    "kind": "backlog",
    "published": "2026-10-22"
@@ -395,15 +395,15 @@
    "published": "2026-08-14"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/youre-the-one-that-i-want/",
+   "url": "https://musicofthe70s.net/blog/songs/annies-song/",
    "feed": "70s-songs",
-   "title": "You're the One That I Want: Grease's Biggest Hit",
-   "description": "You're the One That I Want: how John Farrar wrote the Grease duet, nine weeks at No. 1 in the UK, one week on the Hot 100 and the covers.",
-   "image": "https://musicofthe70s.net/pins/youre-the-one-that-i-want.jpg",
-   "bytes": 195699,
+   "title": "Annie's Song: John Denver's Ski-Lift Love Song",
+   "description": "Annie's Song by John Denver: written in about ten minutes on an Aspen ski lift, two weeks at No. 1 in 1974, its chart peaks and the covers.",
+   "image": "https://musicofthe70s.net/pins/annies-song.jpg",
+   "bytes": 204098,
    "release": "2027-01-01",
    "kind": "backlog",
-   "published": "2026-10-21"
+   "published": "2026-10-22"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/black-sabbath-songs/",
@@ -428,12 +428,12 @@
    "published": "2026-08-12"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/telephone-line-elo/",
+   "url": "https://musicofthe70s.net/blog/songs/youre-the-one-that-i-want/",
    "feed": "70s-songs",
-   "title": "Telephone Line ELO: How Jeff Lynne Made the Ring Tone",
-   "description": "Telephone Line ELO: how Jeff Lynne recreated a US ring tone on a Moog, its No. 7 Hot 100 peak, 23 weeks on the chart and the covers.",
-   "image": "https://musicofthe70s.net/pins/telephone-line-elo.jpg",
-   "bytes": 206999,
+   "title": "You're the One That I Want: Grease's Biggest Hit",
+   "description": "You're the One That I Want: how John Farrar wrote the Grease duet, nine weeks at No. 1 in the UK, one week on the Hot 100 and the covers.",
+   "image": "https://musicofthe70s.net/pins/youre-the-one-that-i-want.jpg",
+   "bytes": 195699,
    "release": "2027-01-02",
    "kind": "backlog",
    "published": "2026-10-21"
@@ -461,12 +461,12 @@
    "published": "2026-08-11"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/if-you-leave-me-now/",
+   "url": "https://musicofthe70s.net/blog/songs/telephone-line-elo/",
    "feed": "70s-songs",
-   "title": "If You Leave Me Now: Chicago's First Number One",
-   "description": "If You Leave Me Now was Chicago's first number one in 1976. Peter Cetera on the writing, the strings, two Grammys, the charts and the covers.",
-   "image": "https://musicofthe70s.net/pins/if-you-leave-me-now.jpg",
-   "bytes": 198073,
+   "title": "Telephone Line ELO: How Jeff Lynne Made the Ring Tone",
+   "description": "Telephone Line ELO: how Jeff Lynne recreated a US ring tone on a Moog, its No. 7 Hot 100 peak, 23 weeks on the chart and the covers.",
+   "image": "https://musicofthe70s.net/pins/telephone-line-elo.jpg",
+   "bytes": 206999,
    "release": "2027-01-03",
    "kind": "backlog",
    "published": "2026-10-21"
@@ -494,12 +494,12 @@
    "published": "2026-08-10"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/comfortably-numb-pink-floyd/",
+   "url": "https://musicofthe70s.net/blog/songs/if-you-leave-me-now/",
    "feed": "70s-songs",
-   "title": "Comfortably Numb: Waters, Gilmour and the Strings Fight",
-   "description": "Comfortably Numb by Pink Floyd: Gilmour's 1978 demo, Waters's 1977 tranquilizer shot, the strings row and how the song lives on in covers.",
-   "image": "https://musicofthe70s.net/pins/comfortably-numb-pink-floyd.jpg",
-   "bytes": 225658,
+   "title": "If You Leave Me Now: Chicago's First Number One",
+   "description": "If You Leave Me Now was Chicago's first number one in 1976. Peter Cetera on the writing, the strings, two Grammys, the charts and the covers.",
+   "image": "https://musicofthe70s.net/pins/if-you-leave-me-now.jpg",
+   "bytes": 198073,
    "release": "2027-01-04",
    "kind": "backlog",
    "published": "2026-10-21"
@@ -527,15 +527,15 @@
    "published": "2026-08-09"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/weve-only-just-begun/",
+   "url": "https://musicofthe70s.net/blog/songs/comfortably-numb-pink-floyd/",
    "feed": "70s-songs",
-   "title": "We've Only Just Begun: From a Bank Ad to Number Two",
-   "description": "We've Only Just Begun began as a bank ad. See how Richard Carpenter found it, how the 1970 single was made, and why it stopped at number two.",
-   "image": "https://musicofthe70s.net/pins/weve-only-just-begun.jpg",
-   "bytes": 196577,
+   "title": "Comfortably Numb: Waters, Gilmour and the Strings Fight",
+   "description": "Comfortably Numb by Pink Floyd: Gilmour's 1978 demo, Waters's 1977 tranquilizer shot, the strings row and how the song lives on in covers.",
+   "image": "https://musicofthe70s.net/pins/comfortably-numb-pink-floyd.jpg",
+   "bytes": 225658,
    "release": "2027-01-05",
    "kind": "backlog",
-   "published": "2026-10-20"
+   "published": "2026-10-21"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/kiss-songs/",
@@ -560,12 +560,12 @@
    "published": "2026-08-09"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/rhiannon-fleetwood-mac/",
+   "url": "https://musicofthe70s.net/blog/songs/weve-only-just-begun/",
    "feed": "70s-songs",
-   "title": "Rhiannon Fleetwood Mac: A Novel, a Myth and a Trance",
-   "description": "Rhiannon Fleetwood Mac began with a novel character, not a myth. Stevie Nicks on the name, the studio splices, the 1976 charts and the live trance.",
-   "image": "https://musicofthe70s.net/pins/rhiannon-fleetwood-mac.jpg",
-   "bytes": 157951,
+   "title": "We've Only Just Begun: From a Bank Ad to Number Two",
+   "description": "We've Only Just Begun began as a bank ad. See how Richard Carpenter found it, how the 1970 single was made, and why it stopped at number two.",
+   "image": "https://musicofthe70s.net/pins/weve-only-just-begun.jpg",
+   "bytes": 196577,
    "release": "2027-01-06",
    "kind": "backlog",
    "published": "2026-10-20"
@@ -593,15 +593,15 @@
    "published": "2026-08-06"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/tiny-dancer/",
+   "url": "https://musicofthe70s.net/blog/songs/rhiannon-fleetwood-mac/",
    "feed": "70s-songs",
-   "title": "Tiny Dancer: Elton John's 1971 Song, Explained",
-   "description": "Tiny Dancer explained: the Bernie Taupin lyric, the Almost Famous scene, its modest No. 41 peak in 1972 and the 5x platinum climb since.",
-   "image": "https://musicofthe70s.net/pins/tiny-dancer.jpg",
-   "bytes": 184005,
+   "title": "Rhiannon Fleetwood Mac: A Novel, a Myth and a Trance",
+   "description": "Rhiannon Fleetwood Mac began with a novel character, not a myth. Stevie Nicks on the name, the studio splices, the 1976 charts and the live trance.",
+   "image": "https://musicofthe70s.net/pins/rhiannon-fleetwood-mac.jpg",
+   "bytes": 157951,
    "release": "2027-01-07",
    "kind": "backlog",
-   "published": "2026-10-19"
+   "published": "2026-10-20"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/hall-and-oates-songs/",
@@ -626,12 +626,12 @@
    "published": "2026-08-05"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/thats-the-way-i-like-it/",
+   "url": "https://musicofthe70s.net/blog/songs/tiny-dancer/",
    "feed": "70s-songs",
-   "title": "That's the Way I Like It by KC and the Sunshine Band",
-   "description": "That's the Way I Like It explained: a 1975 Casey and Finch hit, two non-consecutive weeks at No. 1, a toned-down single and covers.",
-   "image": "https://musicofthe70s.net/pins/thats-the-way-i-like-it.jpg",
-   "bytes": 215543,
+   "title": "Tiny Dancer: Elton John's 1971 Song, Explained",
+   "description": "Tiny Dancer explained: the Bernie Taupin lyric, the Almost Famous scene, its modest No. 41 peak in 1972 and the 5x platinum climb since.",
+   "image": "https://musicofthe70s.net/pins/tiny-dancer.jpg",
+   "bytes": 184005,
    "release": "2027-01-08",
    "kind": "backlog",
    "published": "2026-10-19"
@@ -659,12 +659,12 @@
    "published": "2026-07-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/take-me-home-country-roads/",
+   "url": "https://musicofthe70s.net/blog/songs/thats-the-way-i-like-it/",
    "feed": "70s-songs",
-   "title": "Take Me Home Country Roads: John Denver's 1971 Hit",
-   "description": "Take Me Home Country Roads explained: a Dec. 30, 1970 writing finish, a No. 2 Hot 100 peak, a West Virginia state song and big covers.",
-   "image": "https://musicofthe70s.net/pins/take-me-home-country-roads.jpg",
-   "bytes": 195005,
+   "title": "That's the Way I Like It by KC and the Sunshine Band",
+   "description": "That's the Way I Like It explained: a 1975 Casey and Finch hit, two non-consecutive weeks at No. 1, a toned-down single and covers.",
+   "image": "https://musicofthe70s.net/pins/thats-the-way-i-like-it.jpg",
+   "bytes": 215543,
    "release": "2027-01-09",
    "kind": "backlog",
    "published": "2026-10-19"
@@ -692,12 +692,12 @@
    "published": "2026-07-26"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/midnight-train-to-georgia/",
+   "url": "https://musicofthe70s.net/blog/songs/take-me-home-country-roads/",
    "feed": "70s-songs",
-   "title": "Midnight Train to Georgia by Gladys Knight: The Story",
-   "description": "Midnight Train to Georgia explained: a song born as Midnight Plane to Houston, a one-take vocal, two weeks at No. 1 and a Grammy.",
-   "image": "https://musicofthe70s.net/pins/midnight-train-to-georgia.jpg",
-   "bytes": 219044,
+   "title": "Take Me Home Country Roads: John Denver's 1971 Hit",
+   "description": "Take Me Home Country Roads explained: a Dec. 30, 1970 writing finish, a No. 2 Hot 100 peak, a West Virginia state song and big covers.",
+   "image": "https://musicofthe70s.net/pins/take-me-home-country-roads.jpg",
+   "bytes": 195005,
    "release": "2027-01-10",
    "kind": "backlog",
    "published": "2026-10-19"
@@ -725,12 +725,12 @@
    "published": "2026-07-25"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/kashmir-led-zeppelin/",
+   "url": "https://musicofthe70s.net/blog/songs/midnight-train-to-georgia/",
    "feed": "70s-songs",
-   "title": "Kashmir Led Zeppelin: The 8:37 Song, Explained",
-   "description": "Kashmir Led Zeppelin explained: the Moroccan drive behind the lyric, the DADGAD riff, the orchestra, the 2007 chart run and the 1994 court case.",
-   "image": "https://musicofthe70s.net/pins/kashmir-led-zeppelin.jpg",
-   "bytes": 258932,
+   "title": "Midnight Train to Georgia by Gladys Knight: The Story",
+   "description": "Midnight Train to Georgia explained: a song born as Midnight Plane to Houston, a one-take vocal, two weeks at No. 1 and a Grammy.",
+   "image": "https://musicofthe70s.net/pins/midnight-train-to-georgia.jpg",
+   "bytes": 219044,
    "release": "2027-01-11",
    "kind": "backlog",
    "published": "2026-10-19"
@@ -758,12 +758,12 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/aint-no-mountain-high-enough/",
+   "url": "https://musicofthe70s.net/blog/songs/kashmir-led-zeppelin/",
    "feed": "70s-songs",
-   "title": "Ain't No Mountain High Enough: Diana Ross's 1970 Hit",
-   "description": "Ain't No Mountain High Enough explained: the Ashford and Simpson song, the Gaye and Terrell original, and Diana Ross's 3 weeks at No. 1.",
-   "image": "https://musicofthe70s.net/pins/aint-no-mountain-high-enough.jpg",
-   "bytes": 187355,
+   "title": "Kashmir Led Zeppelin: The 8:37 Song, Explained",
+   "description": "Kashmir Led Zeppelin explained: the Moroccan drive behind the lyric, the DADGAD riff, the orchestra, the 2007 chart run and the 1994 court case.",
+   "image": "https://musicofthe70s.net/pins/kashmir-led-zeppelin.jpg",
+   "bytes": 258932,
    "release": "2027-01-12",
    "kind": "backlog",
    "published": "2026-10-19"
@@ -791,15 +791,15 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/wish-you-were-here-pink-floyd/",
+   "url": "https://musicofthe70s.net/blog/songs/aint-no-mountain-high-enough/",
    "feed": "70s-songs",
-   "title": "Wish You Were Here Pink Floyd: Radio Intro and a Lost Friend",
-   "description": "Wish You Were Here Pink Floyd: the radio-tuned intro, Syd Barrett's 1975 studio visit, Grappelli's buried violin and the album that hit number one.",
-   "image": "https://musicofthe70s.net/pins/wish-you-were-here-pink-floyd.jpg",
-   "bytes": 197675,
+   "title": "Ain't No Mountain High Enough: Diana Ross's 1970 Hit",
+   "description": "Ain't No Mountain High Enough explained: the Ashford and Simpson song, the Gaye and Terrell original, and Diana Ross's 3 weeks at No. 1.",
+   "image": "https://musicofthe70s.net/pins/aint-no-mountain-high-enough.jpg",
+   "bytes": 187355,
    "release": "2027-01-13",
    "kind": "backlog",
-   "published": "2026-10-18"
+   "published": "2026-10-19"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/steely-dan-songs/",
@@ -824,12 +824,12 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/september-earth-wind-and-fire/",
+   "url": "https://musicofthe70s.net/blog/songs/wish-you-were-here-pink-floyd/",
    "feed": "70s-songs",
-   "title": "September Earth Wind and Fire: The No. 8 Hit That Stayed",
-   "description": "September Earth Wind and Fire peaked at No. 8 yet became their anthem. The writers, the 21st night lyric, charts, certifications and covers.",
-   "image": "https://musicofthe70s.net/pins/september-earth-wind-and-fire.jpg",
-   "bytes": 237197,
+   "title": "Wish You Were Here Pink Floyd: Radio Intro and a Lost Friend",
+   "description": "Wish You Were Here Pink Floyd: the radio-tuned intro, Syd Barrett's 1975 studio visit, Grappelli's buried violin and the album that hit number one.",
+   "image": "https://musicofthe70s.net/pins/wish-you-were-here-pink-floyd.jpg",
+   "bytes": 197675,
    "release": "2027-01-14",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -857,12 +857,12 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/mr-blue-sky/",
+   "url": "https://musicofthe70s.net/blog/songs/september-earth-wind-and-fire/",
    "feed": "70s-songs",
-   "title": "Mr. Blue Sky: How ELO Wrote It After Two Weeks of Gloom",
-   "description": "Mr. Blue Sky: how Jeff Lynne wrote ELO’s sunny hit in a Swiss chalet, its No. 35 Hot 100 peak, UK top 6 and Guardians of the Galaxy Vol. 2 revival.",
-   "image": "https://musicofthe70s.net/pins/mr-blue-sky.jpg",
-   "bytes": 184562,
+   "title": "September Earth Wind and Fire: The No. 8 Hit That Stayed",
+   "description": "September Earth Wind and Fire peaked at No. 8 yet became their anthem. The writers, the 21st night lyric, charts, certifications and covers.",
+   "image": "https://musicofthe70s.net/pins/september-earth-wind-and-fire.jpg",
+   "bytes": 237197,
    "release": "2027-01-15",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -890,12 +890,12 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/joy-to-the-world-three-dog-night/",
+   "url": "https://musicofthe70s.net/blog/songs/mr-blue-sky/",
    "feed": "70s-songs",
-   "title": "Joy to the World Three Dog Night: The Story Behind the Hit",
-   "description": "Joy to the World Three Dog Night explained: Hoyt Axton's tune, a band that said no, six weeks at No. 1 and the number one song of 1971.",
-   "image": "https://musicofthe70s.net/pins/joy-to-the-world-three-dog-night.jpg",
-   "bytes": 207857,
+   "title": "Mr. Blue Sky: How ELO Wrote It After Two Weeks of Gloom",
+   "description": "Mr. Blue Sky: how Jeff Lynne wrote ELO’s sunny hit in a Swiss chalet, its No. 35 Hot 100 peak, UK top 6 and Guardians of the Galaxy Vol. 2 revival.",
+   "image": "https://musicofthe70s.net/pins/mr-blue-sky.jpg",
+   "bytes": 184562,
    "release": "2027-01-16",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -923,12 +923,12 @@
    "published": "2026-06-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/i-want-you-back/",
+   "url": "https://musicofthe70s.net/blog/songs/joy-to-the-world-three-dog-night/",
    "feed": "70s-songs",
-   "title": "I Want You Back: Jackson 5's First No. 1, Michael at 11",
-   "description": "I Want You Back: how The Corporation wrote the Jackson 5's first No. 1 with 11-year-old Michael Jackson on lead, plus its charts, awards and covers.",
-   "image": "https://musicofthe70s.net/pins/i-want-you-back.jpg",
-   "bytes": 192762,
+   "title": "Joy to the World Three Dog Night: The Story Behind the Hit",
+   "description": "Joy to the World Three Dog Night explained: Hoyt Axton's tune, a band that said no, six weeks at No. 1 and the number one song of 1971.",
+   "image": "https://musicofthe70s.net/pins/joy-to-the-world-three-dog-night.jpg",
+   "bytes": 207857,
    "release": "2027-01-17",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -956,12 +956,12 @@
    "published": "2026-11-07"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/i-am-woman/",
+   "url": "https://musicofthe70s.net/blog/songs/i-want-you-back/",
    "feed": "70s-songs",
-   "title": "I Am Woman by Helen Reddy: The Story Behind the Anthem",
-   "description": "I Am Woman by Helen Reddy explained: who wrote it, the 1972 re-recording, one week at No. 1, a 1973 Grammy and a 2025 registry honor.",
-   "image": "https://musicofthe70s.net/pins/i-am-woman.jpg",
-   "bytes": 191475,
+   "title": "I Want You Back: Jackson 5's First No. 1, Michael at 11",
+   "description": "I Want You Back: how The Corporation wrote the Jackson 5's first No. 1 with 11-year-old Michael Jackson on lead, plus its charts, awards and covers.",
+   "image": "https://musicofthe70s.net/pins/i-want-you-back.jpg",
+   "bytes": 192762,
    "release": "2027-01-18",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -978,12 +978,12 @@
    "published": "2026-11-30"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/hopelessly-devoted-to-you/",
+   "url": "https://musicofthe70s.net/blog/songs/i-am-woman/",
    "feed": "70s-songs",
-   "title": "Hopelessly Devoted to You: Grease Ballad Written Mid-Shoot",
-   "description": "Hopelessly Devoted to You: how John Farrar wrote Sandy's Grease ballad mid-shoot, its No. 3 Hot 100 peak, the Oscar loss and Sonia's 1994 cover.",
-   "image": "https://musicofthe70s.net/pins/hopelessly-devoted-to-you.jpg",
-   "bytes": 239218,
+   "title": "I Am Woman by Helen Reddy: The Story Behind the Anthem",
+   "description": "I Am Woman by Helen Reddy explained: who wrote it, the 1972 re-recording, one week at No. 1, a 1973 Grammy and a 2025 registry honor.",
+   "image": "https://musicofthe70s.net/pins/i-am-woman.jpg",
+   "bytes": 191475,
    "release": "2027-01-19",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -1000,12 +1000,12 @@
    "published": "2026-11-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/copacabana-barry-manilow/",
+   "url": "https://musicofthe70s.net/blog/songs/hopelessly-devoted-to-you/",
    "feed": "70s-songs",
-   "title": "Copacabana Barry Manilow: The Story Behind Lola and Tony",
-   "description": "Copacabana Barry Manilow explained: the Rio hotel idea, Lola and Tony, the No. 8 peak, a Grammy and the 1985 TV musical it grew into.",
-   "image": "https://musicofthe70s.net/pins/copacabana-barry-manilow.jpg",
-   "bytes": 207791,
+   "title": "Hopelessly Devoted to You: Grease Ballad Written Mid-Shoot",
+   "description": "Hopelessly Devoted to You: how John Farrar wrote Sandy's Grease ballad mid-shoot, its No. 3 Hot 100 peak, the Oscar loss and Sonia's 1994 cover.",
+   "image": "https://musicofthe70s.net/pins/hopelessly-devoted-to-you.jpg",
+   "bytes": 239218,
    "release": "2027-01-20",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -1022,12 +1022,12 @@
    "published": "2026-11-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/25-or-6-to-4/",
+   "url": "https://musicofthe70s.net/blog/songs/copacabana-barry-manilow/",
    "feed": "70s-songs",
-   "title": "25 or 6 to 4: What Chicago's Song Title Really Means",
-   "description": "25 or 6 to 4 is a clock time, not a code. How Robert Lamm wrote it at 3:35 a.m., the wah-wah solo, the number four peak and the ban in Singapore.",
-   "image": "https://musicofthe70s.net/pins/25-or-6-to-4.jpg",
-   "bytes": 178024,
+   "title": "Copacabana Barry Manilow: The Story Behind Lola and Tony",
+   "description": "Copacabana Barry Manilow explained: the Rio hotel idea, Lola and Tony, the No. 8 peak, a Grammy and the 1985 TV musical it grew into.",
+   "image": "https://musicofthe70s.net/pins/copacabana-barry-manilow.jpg",
+   "bytes": 207791,
    "release": "2027-01-21",
    "kind": "backlog",
    "published": "2026-10-18"
@@ -1044,15 +1044,15 @@
    "published": "2026-11-28"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/dreams-fleetwood-mac/",
+   "url": "https://musicofthe70s.net/blog/songs/25-or-6-to-4/",
    "feed": "70s-songs",
-   "title": "Dreams Fleetwood Mac: Written in 10 Minutes, Alive in 2020",
-   "description": "Dreams Fleetwood Mac took Stevie Nicks 10 minutes to write and one week at number one. How it was recorded and why a 2020 skateboard video revived it.",
-   "image": "https://musicofthe70s.net/pins/dreams-fleetwood-mac.jpg",
-   "bytes": 231925,
+   "title": "25 or 6 to 4: What Chicago's Song Title Really Means",
+   "description": "25 or 6 to 4 is a clock time, not a code. How Robert Lamm wrote it at 3:35 a.m., the wah-wah solo, the number four peak and the ban in Singapore.",
+   "image": "https://musicofthe70s.net/pins/25-or-6-to-4.jpg",
+   "bytes": 178024,
    "release": "2027-01-22",
    "kind": "backlog",
-   "published": "2026-10-17"
+   "published": "2026-10-18"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/cher-songs/",
@@ -1066,12 +1066,12 @@
    "published": "2026-11-23"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/close-to-you/",
+   "url": "https://musicofthe70s.net/blog/songs/dreams-fleetwood-mac/",
    "feed": "70s-songs",
-   "title": "Close to You: Who Recorded It Before the Carpenters",
-   "description": "Close to You was cut by Richard Chamberlain, Dionne Warwick and Dusty Springfield first. How the Carpenters made it a 1970 number one.",
-   "image": "https://musicofthe70s.net/pins/close-to-you.jpg",
-   "bytes": 229030,
+   "title": "Dreams Fleetwood Mac: Written in 10 Minutes, Alive in 2020",
+   "description": "Dreams Fleetwood Mac took Stevie Nicks 10 minutes to write and one week at number one. How it was recorded and why a 2020 skateboard video revived it.",
+   "image": "https://musicofthe70s.net/pins/dreams-fleetwood-mac.jpg",
+   "bytes": 231925,
    "release": "2027-01-23",
    "kind": "backlog",
    "published": "2026-10-17"
@@ -1088,15 +1088,15 @@
    "published": "2026-11-23"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/stairway-to-heaven/",
+   "url": "https://musicofthe70s.net/blog/songs/close-to-you/",
    "feed": "70s-songs",
-   "title": "Stairway to Heaven: Every Section of the 8:02 Explained",
-   "description": "Stairway to Heaven, timed section by section: the Welsh cottage, the studios, the Belfast debut, the radio record and the Taurus case.",
-   "image": "https://musicofthe70s.net/pins/stairway-to-heaven.jpg",
-   "bytes": 224838,
+   "title": "Close to You: Who Recorded It Before the Carpenters",
+   "description": "Close to You was cut by Richard Chamberlain, Dionne Warwick and Dusty Springfield first. How the Carpenters made it a 1970 number one.",
+   "image": "https://musicofthe70s.net/pins/close-to-you.jpg",
+   "bytes": 229030,
    "release": "2027-01-24",
    "kind": "backlog",
-   "published": "2026-10-16"
+   "published": "2026-10-17"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/michael-jackson-songs/",
@@ -1110,12 +1110,12 @@
    "published": "2026-11-21"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/rocket-man-elton-john/",
+   "url": "https://musicofthe70s.net/blog/songs/stairway-to-heaven/",
    "feed": "70s-songs",
-   "title": "Rocket Man Elton John: The Hit That Peaked at No. 6",
-   "description": "Rocket Man Elton John never hit number one. See its No. 6 Hot 100 peak, the Bradbury story behind it, and the Shatner and Kate Bush covers.",
-   "image": "https://musicofthe70s.net/pins/rocket-man-elton-john.jpg",
-   "bytes": 198187,
+   "title": "Stairway to Heaven: Every Section of the 8:02 Explained",
+   "description": "Stairway to Heaven, timed section by section: the Welsh cottage, the studios, the Belfast debut, the radio record and the Taurus case.",
+   "image": "https://musicofthe70s.net/pins/stairway-to-heaven.jpg",
+   "bytes": 224838,
    "release": "2027-01-25",
    "kind": "backlog",
    "published": "2026-10-16"
@@ -1132,15 +1132,15 @@
    "published": "2026-11-13"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-one-hit-wonders/",
+   "url": "https://musicofthe70s.net/blog/songs/rocket-man-elton-john/",
    "feed": "70s-songs",
-   "title": "70s One Hit Wonders: 147 Verified, One Chart Hit Each",
-   "description": "147 real 70s one hit wonders, verified against this site's own Billboard data and each act's full career chart history. Sortable, with plays.",
-   "image": "https://musicofthe70s.net/pins/70s-one-hit-wonders.jpg",
-   "bytes": 217444,
+   "title": "Rocket Man Elton John: The Hit That Peaked at No. 6",
+   "description": "Rocket Man Elton John never hit number one. See its No. 6 Hot 100 peak, the Bradbury story behind it, and the Shatner and Kate Bush covers.",
+   "image": "https://musicofthe70s.net/pins/rocket-man-elton-john.jpg",
+   "bytes": 198187,
    "release": "2027-01-26",
    "kind": "backlog",
-   "published": "2026-09-27"
+   "published": "2026-10-16"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/70s-rock-bands/",
@@ -1154,12 +1154,12 @@
    "published": "2026-11-09"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/70s-number-one-hits/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-one-hit-wonders/",
    "feed": "70s-songs",
-   "title": "70s Number One Hits: Every Billboard #1, 1970 to 1979",
-   "description": "All 253 70s number one hits on the Billboard Hot 100, from Raindrops to Escape. Play them, sort by weeks at #1, and jump to every year and date page.",
-   "image": "https://musicofthe70s.net/pins/70s-number-one-hits.jpg",
-   "bytes": 189436,
+   "title": "70s One Hit Wonders: 147 Verified, One Chart Hit Each",
+   "description": "147 real 70s one hit wonders, verified against this site's own Billboard data and each act's full career chart history. Sortable, with plays.",
+   "image": "https://musicofthe70s.net/pins/70s-one-hit-wonders.jpg",
+   "bytes": 217444,
    "release": "2027-01-27",
    "kind": "backlog",
    "published": "2026-09-27"
@@ -1176,15 +1176,15 @@
    "published": "2026-10-16"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/tragedy-bee-gees/",
+   "url": "https://musicofthe70s.net/blog/songs/70s-number-one-hits/",
    "feed": "70s-songs",
-   "title": "Tragedy Bee Gees: The 1979 Original Behind Steps' Cover",
-   "description": "Tragedy Bee Gees blended disco with a country chord change in 1979, then Steps sent it back to number one in 1998 with an even bigger seller.",
-   "image": "https://musicofthe70s.net/pins/tragedy-bee-gees.jpg",
-   "bytes": 258080,
+   "title": "70s Number One Hits: Every Billboard #1, 1970 to 1979",
+   "description": "All 253 70s number one hits on the Billboard Hot 100, from Raindrops to Escape. Play them, sort by weeks at #1, and jump to every year and date page.",
+   "image": "https://musicofthe70s.net/pins/70s-number-one-hits.jpg",
+   "bytes": 189436,
    "release": "2027-01-28",
    "kind": "backlog",
-   "published": "2026-09-25"
+   "published": "2026-09-27"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/kc-and-the-sunshine-band-songs/",
@@ -1198,15 +1198,15 @@
    "published": "2026-10-15"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/too-much-heaven/",
+   "url": "https://musicofthe70s.net/blog/songs/tragedy-bee-gees/",
    "feed": "70s-songs",
-   "title": "Too Much Heaven: The Bee Gees Ballad That Bumped Le Freak From Number One",
-   "description": "Too Much Heaven knocked Le Freak off number one for two weeks in January 1979, and the Bee Gees gave every dollar of it to UNICEF. Here's the real story.",
-   "image": "https://musicofthe70s.net/pins/too-much-heaven.jpg",
-   "bytes": 232338,
+   "title": "Tragedy Bee Gees: The 1979 Original Behind Steps' Cover",
+   "description": "Tragedy Bee Gees blended disco with a country chord change in 1979, then Steps sent it back to number one in 1998 with an even bigger seller.",
+   "image": "https://musicofthe70s.net/pins/tragedy-bee-gees.jpg",
+   "bytes": 258080,
    "release": "2027-01-29",
    "kind": "backlog",
-   "published": "2026-09-24"
+   "published": "2026-09-25"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/john-denver-songs/",
@@ -1231,15 +1231,15 @@
    "published": "2026-10-26"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/living-for-the-city/",
+   "url": "https://musicofthe70s.net/blog/songs/too-much-heaven/",
    "feed": "70s-songs",
-   "title": "Living for the City: Stevie Wonder's Grammy-Winning Hit",
-   "description": "Living for the City hit #8, not #45. See Stevie Wonder's real chart peak, the Grammy it won, and the voices behind its spoken-word story.",
-   "image": "https://musicofthe70s.net/pins/living-for-the-city.jpg",
-   "bytes": 152737,
+   "title": "Too Much Heaven: The Bee Gees Ballad That Bumped Le Freak From Number One",
+   "description": "Too Much Heaven knocked Le Freak off number one for two weeks in January 1979, and the Bee Gees gave every dollar of it to UNICEF. Here's the real story.",
+   "image": "https://musicofthe70s.net/pins/too-much-heaven.jpg",
+   "bytes": 232338,
    "release": "2027-01-30",
    "kind": "backlog",
-   "published": "2026-09-23"
+   "published": "2026-09-24"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/gladys-knight-songs/",
@@ -1253,12 +1253,12 @@
    "published": "2026-10-15"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/how-deep-is-your-love/",
+   "url": "https://musicofthe70s.net/blog/songs/living-for-the-city/",
    "feed": "70s-songs",
-   "title": "How Deep Is Your Love: The Bee Gees Ballad Almost Given Away",
-   "description": "How Deep Is Your Love was written for Yvonne Elliman, not the Bee Gees themselves. See the real chart run, the Grammy win and the 1983 lawsuit.",
-   "image": "https://musicofthe70s.net/pins/how-deep-is-your-love.jpg",
-   "bytes": 175708,
+   "title": "Living for the City: Stevie Wonder's Grammy-Winning Hit",
+   "description": "Living for the City hit #8, not #45. See Stevie Wonder's real chart peak, the Grammy it won, and the voices behind its spoken-word story.",
+   "image": "https://musicofthe70s.net/pins/living-for-the-city.jpg",
+   "bytes": 152737,
    "release": "2027-01-31",
    "kind": "backlog",
    "published": "2026-09-23"
@@ -1275,15 +1275,15 @@
    "published": "2026-10-14"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/macarthur-park-donna-summer/",
+   "url": "https://musicofthe70s.net/blog/songs/how-deep-is-your-love/",
    "feed": "70s-songs",
-   "title": "MacArthur Park Donna Summer: Her First Number One Hit",
-   "description": "MacArthur Park Donna Summer turned a 1968 Jimmy Webb ballad into a 17-minute disco suite, and her real first Hot 100 number one, not her third.",
-   "image": "https://musicofthe70s.net/pins/macarthur-park-donna-summer.jpg",
-   "bytes": 186146,
+   "title": "How Deep Is Your Love: The Bee Gees Ballad Almost Given Away",
+   "description": "How Deep Is Your Love was written for Yvonne Elliman, not the Bee Gees themselves. See the real chart run, the Grammy win and the 1983 lawsuit.",
+   "image": "https://musicofthe70s.net/pins/how-deep-is-your-love.jpg",
+   "bytes": 175708,
    "release": "2027-02-01",
    "kind": "backlog",
-   "published": "2026-09-22"
+   "published": "2026-09-23"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/helen-reddy-songs/",
@@ -1297,12 +1297,12 @@
    "published": "2026-10-14"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/heartache-tonight/",
+   "url": "https://musicofthe70s.net/blog/songs/macarthur-park-donna-summer/",
    "feed": "70s-songs",
-   "title": "Heartache Tonight: The Eagles' Last Trip to Number One",
-   "description": "Heartache Tonight gave the Eagles their fifth and final Billboard #1. See how a phone call with Bob Seger built the chorus in minutes.",
-   "image": "https://musicofthe70s.net/pins/heartache-tonight.jpg",
-   "bytes": 208044,
+   "title": "MacArthur Park Donna Summer: Her First Number One Hit",
+   "description": "MacArthur Park Donna Summer turned a 1968 Jimmy Webb ballad into a 17-minute disco suite, and her real first Hot 100 number one, not her third.",
+   "image": "https://musicofthe70s.net/pins/macarthur-park-donna-summer.jpg",
+   "bytes": 186146,
    "release": "2027-02-02",
    "kind": "backlog",
    "published": "2026-09-22"
@@ -1319,15 +1319,15 @@
    "published": "2026-10-14"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/night-fever/",
+   "url": "https://musicofthe70s.net/blog/songs/heartache-tonight/",
    "feed": "70s-songs",
-   "title": "Night Fever: The Bee Gees Song That Renamed a Movie",
-   "description": "Night Fever gave Saturday Night Fever its own title. The Bee Gees song spent eight weeks at #1 on the Hot 100 and won a Grammy along the way.",
-   "image": "https://musicofthe70s.net/pins/night-fever.jpg",
-   "bytes": 179094,
+   "title": "Heartache Tonight: The Eagles' Last Trip to Number One",
+   "description": "Heartache Tonight gave the Eagles their fifth and final Billboard #1. See how a phone call with Bob Seger built the chorus in minutes.",
+   "image": "https://musicofthe70s.net/pins/heartache-tonight.jpg",
+   "bytes": 208044,
    "release": "2027-02-03",
    "kind": "backlog",
-   "published": "2026-09-21"
+   "published": "2026-09-22"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/barry-manilow-songs/",
@@ -1341,15 +1341,15 @@
    "published": "2026-10-14"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/the-name-of-the-game-abba/",
+   "url": "https://musicofthe70s.net/blog/songs/night-fever/",
    "feed": "70s-songs",
-   "title": "The Name of the Game ABBA: The Unfinished Film Song",
-   "description": "The Name of the Game ABBA started as an unfinished film cue called A Bit of Myself. See how it became a UK #1 and a US near-miss in 1977-78.",
-   "image": "https://musicofthe70s.net/pins/the-name-of-the-game-abba.jpg",
-   "bytes": 194409,
+   "title": "Night Fever: The Bee Gees Song That Renamed a Movie",
+   "description": "Night Fever gave Saturday Night Fever its own title. The Bee Gees song spent eight weeks at #1 on the Hot 100 and won a Grammy along the way.",
+   "image": "https://musicofthe70s.net/pins/night-fever.jpg",
+   "bytes": 179094,
    "release": "2027-02-04",
    "kind": "backlog",
-   "published": "2026-09-17"
+   "published": "2026-09-21"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/olivia-newton-john-songs/",
@@ -1363,15 +1363,15 @@
    "published": "2026-10-13"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/sir-duke-stevie-wonder/",
+   "url": "https://musicofthe70s.net/blog/songs/the-name-of-the-game-abba/",
    "feed": "70s-songs",
-   "title": "Sir Duke Stevie Wonder: The Tribute That Topped the Charts",
-   "description": "Sir Duke Stevie Wonder honored Duke Ellington and hit #1. The chart-verified story behind the Songs in the Key of Life classic.",
-   "image": "https://musicofthe70s.net/pins/sir-duke-stevie-wonder.jpg",
-   "bytes": 162295,
+   "title": "The Name of the Game ABBA: The Unfinished Film Song",
+   "description": "The Name of the Game ABBA started as an unfinished film cue called A Bit of Myself. See how it became a UK #1 and a US near-miss in 1977-78.",
+   "image": "https://musicofthe70s.net/pins/the-name-of-the-game-abba.jpg",
+   "bytes": 194409,
    "release": "2027-02-05",
    "kind": "backlog",
-   "published": "2026-09-15"
+   "published": "2026-09-17"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/jackson-5-songs/",
@@ -1385,15 +1385,15 @@
    "published": "2026-10-13"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/last-dance/",
+   "url": "https://musicofthe70s.net/blog/songs/sir-duke-stevie-wonder/",
    "feed": "70s-songs",
-   "title": "Last Dance: The Song That Won Donna Summer Her First Grammy",
-   "description": "Last Dance won Donna Summer an Oscar, a Golden Globe and her first Grammy from one movie cue. The chart-verified story behind 1978's biggest hit.",
-   "image": "https://musicofthe70s.net/pins/last-dance.jpg",
-   "bytes": 244856,
+   "title": "Sir Duke Stevie Wonder: The Tribute That Topped the Charts",
+   "description": "Sir Duke Stevie Wonder honored Duke Ellington and hit #1. The chart-verified story behind the Songs in the Key of Life classic.",
+   "image": "https://musicofthe70s.net/pins/sir-duke-stevie-wonder.jpg",
+   "bytes": 162295,
    "release": "2027-02-06",
    "kind": "backlog",
-   "published": "2026-09-14"
+   "published": "2026-09-15"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/electric-light-orchestra-songs/",
@@ -1407,15 +1407,15 @@
    "published": "2026-10-13"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/new-kid-in-town/",
+   "url": "https://musicofthe70s.net/blog/songs/last-dance/",
    "feed": "70s-songs",
-   "title": "New Kid in Town: The Eagles' Song About Being Replaced",
-   "description": "New Kid in Town gave the Eagles their first Hotel California hit, written after seeing Bruce Springsteen and built on the fear of being replaced.",
-   "image": "https://musicofthe70s.net/pins/new-kid-in-town.jpg",
-   "bytes": 232769,
+   "title": "Last Dance: The Song That Won Donna Summer Her First Grammy",
+   "description": "Last Dance won Donna Summer an Oscar, a Golden Globe and her first Grammy from one movie cue. The chart-verified story behind 1978's biggest hit.",
+   "image": "https://musicofthe70s.net/pins/last-dance.jpg",
+   "bytes": 244856,
    "release": "2027-02-07",
    "kind": "backlog",
-   "published": "2026-09-13"
+   "published": "2026-09-14"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/pink-floyd-songs/",
@@ -1429,15 +1429,15 @@
    "published": "2026-10-12"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/you-should-be-dancing/",
+   "url": "https://musicofthe70s.net/blog/songs/new-kid-in-town/",
    "feed": "70s-songs",
-   "title": "You Should Be Dancing: Where Barry Gibb's Falsetto Began",
-   "description": "You Should Be Dancing gave Barry Gibb his first falsetto lead and the Bee Gees a disco #1, with a surprise cameo from Stephen Stills on timbales.",
-   "image": "https://musicofthe70s.net/pins/you-should-be-dancing.jpg",
-   "bytes": 260167,
+   "title": "New Kid in Town: The Eagles' Song About Being Replaced",
+   "description": "New Kid in Town gave the Eagles their first Hotel California hit, written after seeing Bruce Springsteen and built on the fear of being replaced.",
+   "image": "https://musicofthe70s.net/pins/new-kid-in-town.jpg",
+   "bytes": 232769,
    "release": "2027-02-08",
    "kind": "backlog",
-   "published": "2026-09-12"
+   "published": "2026-09-13"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/fleetwood-mac-songs/",
@@ -1451,15 +1451,15 @@
    "published": "2026-10-12"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/take-a-chance-on-me/",
+   "url": "https://musicofthe70s.net/blog/songs/you-should-be-dancing/",
    "feed": "70s-songs",
-   "title": "Take a Chance on Me: ABBA's Jogging-Born #1 Hit",
-   "description": "Take a Chance on Me hit #1 in the UK and #3 in the US. The real story behind ABBA's jogging-born title and its grueling 40-track vocal session.",
-   "image": "https://musicofthe70s.net/pins/take-a-chance-on-me.jpg",
-   "bytes": 156290,
+   "title": "You Should Be Dancing: Where Barry Gibb's Falsetto Began",
+   "description": "You Should Be Dancing gave Barry Gibb his first falsetto lead and the Bee Gees a disco #1, with a surprise cameo from Stephen Stills on timbales.",
+   "image": "https://musicofthe70s.net/pins/you-should-be-dancing.jpg",
+   "bytes": 260167,
    "release": "2027-02-09",
    "kind": "backlog",
-   "published": "2026-09-11"
+   "published": "2026-09-12"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/chicago-band-songs/",
@@ -1473,15 +1473,15 @@
    "published": "2026-10-12"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/flash-light-parliament/",
+   "url": "https://musicofthe70s.net/blog/songs/take-a-chance-on-me/",
    "feed": "70s-songs",
-   "title": "Flash Light Parliament: The Bass Line That Wasn't a Bass",
-   "description": "Flash Light Parliament built its famous bass line on three chained Minimoog synths, not a bass guitar, and rode it to Casablanca's first R&B No. 1.",
-   "image": "https://musicofthe70s.net/pins/flash-light-parliament.jpg",
-   "bytes": 224935,
+   "title": "Take a Chance on Me: ABBA's Jogging-Born #1 Hit",
+   "description": "Take a Chance on Me hit #1 in the UK and #3 in the US. The real story behind ABBA's jogging-born title and its grueling 40-track vocal session.",
+   "image": "https://musicofthe70s.net/pins/take-a-chance-on-me.jpg",
+   "bytes": 156290,
    "release": "2027-02-10",
    "kind": "backlog",
-   "published": "2026-09-10"
+   "published": "2026-09-11"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/carpenters-songs/",
@@ -1495,12 +1495,12 @@
    "published": "2026-10-12"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/blue-eyes-crying-in-the-rain/",
+   "url": "https://musicofthe70s.net/blog/songs/flash-light-parliament/",
    "feed": "70s-songs",
-   "title": "Blue Eyes Crying in the Rain: Nelson's First No. 1",
-   "description": "Blue Eyes Crying in the Rain gave Willie Nelson his first number one as a performer in 1975, a Fred Rose cover Columbia nearly rejected as a demo.",
-   "image": "https://musicofthe70s.net/pins/blue-eyes-crying-in-the-rain.jpg",
-   "bytes": 189196,
+   "title": "Flash Light Parliament: The Bass Line That Wasn't a Bass",
+   "description": "Flash Light Parliament built its famous bass line on three chained Minimoog synths, not a bass guitar, and rode it to Casablanca's first R&B No. 1.",
+   "image": "https://musicofthe70s.net/pins/flash-light-parliament.jpg",
+   "bytes": 224935,
    "release": "2027-02-11",
    "kind": "backlog",
    "published": "2026-09-10"
@@ -1517,15 +1517,15 @@
    "published": "2026-10-11"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/time-in-a-bottle-jim-croce/",
+   "url": "https://musicofthe70s.net/blog/songs/blue-eyes-crying-in-the-rain/",
    "feed": "70s-songs",
-   "title": "Time in a Bottle Jim Croce: The Number One He Never Heard",
-   "description": "Time in a Bottle Jim Croce wrote in 1970 for his unborn son became his second number one, three months after he died. The real chart story.",
-   "image": "https://musicofthe70s.net/pins/time-in-a-bottle-jim-croce.jpg",
-   "bytes": 178956,
+   "title": "Blue Eyes Crying in the Rain: Nelson's First No. 1",
+   "description": "Blue Eyes Crying in the Rain gave Willie Nelson his first number one as a performer in 1975, a Fred Rose cover Columbia nearly rejected as a demo.",
+   "image": "https://musicofthe70s.net/pins/blue-eyes-crying-in-the-rain.jpg",
+   "bytes": 189196,
    "release": "2027-02-12",
    "kind": "backlog",
-   "published": "2026-09-09"
+   "published": "2026-09-10"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/elton-john/",
@@ -1539,12 +1539,12 @@
    "published": "2026-10-10"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/in-the-navy-village-people/",
+   "url": "https://musicofthe70s.net/blog/songs/time-in-a-bottle-jim-croce/",
    "feed": "70s-songs",
-   "title": "In the Navy Village People: The Song the Navy Almost Used",
-   "description": "In the Navy Village People peaked at #3 on the Hot 100 in 1979, the disco hit the real US Navy almost used for recruitment before backing out.",
-   "image": "https://musicofthe70s.net/pins/in-the-navy-village-people.jpg",
-   "bytes": 228918,
+   "title": "Time in a Bottle Jim Croce: The Number One He Never Heard",
+   "description": "Time in a Bottle Jim Croce wrote in 1970 for his unborn son became his second number one, three months after he died. The real chart story.",
+   "image": "https://musicofthe70s.net/pins/time-in-a-bottle-jim-croce.jpg",
+   "bytes": 178956,
    "release": "2027-02-13",
    "kind": "backlog",
    "published": "2026-09-09"
@@ -1561,15 +1561,15 @@
    "published": "2026-09-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/you-are-the-sunshine-of-my-life/",
+   "url": "https://musicofthe70s.net/blog/songs/in-the-navy-village-people/",
    "feed": "70s-songs",
-   "title": "You Are the Sunshine of My Life: Written After the Divorce",
-   "description": "You Are the Sunshine of My Life hit #1 in 1973, recorded the same summer Stevie Wonder's marriage to Syreeta Wright ended. The real story, chart-verified.",
-   "image": "https://musicofthe70s.net/pins/you-are-the-sunshine-of-my-life.jpg",
-   "bytes": 250281,
+   "title": "In the Navy Village People: The Song the Navy Almost Used",
+   "description": "In the Navy Village People peaked at #3 on the Hot 100 in 1979, the disco hit the real US Navy almost used for recruitment before backing out.",
+   "image": "https://musicofthe70s.net/pins/in-the-navy-village-people.jpg",
+   "bytes": 228918,
    "release": "2027-02-14",
    "kind": "backlog",
-   "published": "2026-09-08"
+   "published": "2026-09-09"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/70s-singers/",
@@ -1583,12 +1583,12 @@
    "published": "2026-09-28"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/marvin-gaye-lets-get-it-on/",
+   "url": "https://musicofthe70s.net/blog/songs/you-are-the-sunshine-of-my-life/",
    "feed": "70s-songs",
-   "title": "Marvin Gaye Let's Get It On: A Number One That Got Bumped",
-   "description": "Marvin Gaye Let's Get It On hit number one twice in September 1973, interrupted by Helen Reddy. The real songwriting and chart story, verified.",
-   "image": "https://musicofthe70s.net/pins/marvin-gaye-lets-get-it-on.jpg",
-   "bytes": 177077,
+   "title": "You Are the Sunshine of My Life: Written After the Divorce",
+   "description": "You Are the Sunshine of My Life hit #1 in 1973, recorded the same summer Stevie Wonder's marriage to Syreeta Wright ended. The real story, chart-verified.",
+   "image": "https://musicofthe70s.net/pins/you-are-the-sunshine-of-my-life.jpg",
+   "bytes": 250281,
    "release": "2027-02-15",
    "kind": "backlog",
    "published": "2026-09-08"
@@ -1605,12 +1605,12 @@
    "published": "2026-09-28"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/i-will-always-love-you-dolly-parton/",
+   "url": "https://musicofthe70s.net/blog/songs/marvin-gaye-lets-get-it-on/",
    "feed": "70s-songs",
-   "title": "I Will Always Love You Dolly Parton: She Said No to Elvis",
-   "description": "I Will Always Love You Dolly Parton wrote in 1973 hit #1 country twice. In between, she turned down Elvis Presley's manager. The real chart story.",
-   "image": "https://musicofthe70s.net/pins/i-will-always-love-you-dolly-parton.jpg",
-   "bytes": 161192,
+   "title": "Marvin Gaye Let's Get It On: A Number One That Got Bumped",
+   "description": "Marvin Gaye Let's Get It On hit number one twice in September 1973, interrupted by Helen Reddy. The real songwriting and chart story, verified.",
+   "image": "https://musicofthe70s.net/pins/marvin-gaye-lets-get-it-on.jpg",
+   "bytes": 177077,
    "release": "2027-02-16",
    "kind": "backlog",
    "published": "2026-09-08"
@@ -1627,12 +1627,12 @@
    "published": "2026-08-31"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/bad-girls/",
+   "url": "https://musicofthe70s.net/blog/songs/i-will-always-love-you-dolly-parton/",
    "feed": "70s-songs",
-   "title": "Bad Girls: The Donna Summer Hit a Police Stop Inspired",
-   "description": "Bad Girls held number one for five weeks in 1979. The real Sunset Boulevard incident that inspired Donna Summer's biggest Hot 100 hit, verified.",
-   "image": "https://musicofthe70s.net/pins/bad-girls.jpg",
-   "bytes": 152901,
+   "title": "I Will Always Love You Dolly Parton: She Said No to Elvis",
+   "description": "I Will Always Love You Dolly Parton wrote in 1973 hit #1 country twice. In between, she turned down Elvis Presley's manager. The real chart story.",
+   "image": "https://musicofthe70s.net/pins/i-will-always-love-you-dolly-parton.jpg",
+   "bytes": 161192,
    "release": "2027-02-17",
    "kind": "backlog",
    "published": "2026-09-08"
@@ -1649,15 +1649,15 @@
    "published": "2026-08-30"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/somebody-to-love/",
+   "url": "https://musicofthe70s.net/blog/songs/bad-girls/",
    "feed": "70s-songs",
-   "title": "Somebody to Love: The Song Freddie Mercury Wrote Alone",
-   "description": "Somebody to Love was Freddie Mercury's solo composition, built to sound like a 100-voice gospel choir from three singers. Real 1976 chart data inside.",
-   "image": "https://musicofthe70s.net/pins/somebody-to-love.jpg",
-   "bytes": 250352,
+   "title": "Bad Girls: The Donna Summer Hit a Police Stop Inspired",
+   "description": "Bad Girls held number one for five weeks in 1979. The real Sunset Boulevard incident that inspired Donna Summer's biggest Hot 100 hit, verified.",
+   "image": "https://musicofthe70s.net/pins/bad-girls.jpg",
+   "bytes": 152901,
    "release": "2027-02-18",
    "kind": "backlog",
-   "published": "2026-09-07"
+   "published": "2026-09-08"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/rick-james/",
@@ -1671,12 +1671,12 @@
    "published": "2026-08-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/jive-talkin/",
+   "url": "https://musicofthe70s.net/blog/songs/somebody-to-love/",
    "feed": "70s-songs",
-   "title": "Jive Talkin: The Bridge Sound That Rebuilt the Bee Gees",
-   "description": "Jive Talkin came from tires on a Miami bridge and a misheard word. It ended a four-year US chart drought for the Bee Gees in 1975.",
-   "image": "https://musicofthe70s.net/pins/jive-talkin.jpg",
-   "bytes": 188908,
+   "title": "Somebody to Love: The Song Freddie Mercury Wrote Alone",
+   "description": "Somebody to Love was Freddie Mercury's solo composition, built to sound like a 100-voice gospel choir from three singers. Real 1976 chart data inside.",
+   "image": "https://musicofthe70s.net/pins/somebody-to-love.jpg",
+   "bytes": 250352,
    "release": "2027-02-19",
    "kind": "backlog",
    "published": "2026-09-07"
@@ -1693,12 +1693,12 @@
    "published": "2026-08-29"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/best-of-my-love/",
+   "url": "https://musicofthe70s.net/blog/songs/jive-talkin/",
    "feed": "70s-songs",
-   "title": "Best of My Love: The Number One the Eagles Didn't Want",
-   "description": "Best of My Love gave the Eagles their first number one in 1975, a soft country ballad the band and their own label almost buried first.",
-   "image": "https://musicofthe70s.net/pins/best-of-my-love.jpg",
-   "bytes": 183154,
+   "title": "Jive Talkin: The Bridge Sound That Rebuilt the Bee Gees",
+   "description": "Jive Talkin came from tires on a Miami bridge and a misheard word. It ended a four-year US chart drought for the Bee Gees in 1975.",
+   "image": "https://musicofthe70s.net/pins/jive-talkin.jpg",
+   "bytes": 188908,
    "release": "2027-02-20",
    "kind": "backlog",
    "published": "2026-09-07"
@@ -1715,12 +1715,12 @@
    "published": "2026-08-27"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/al-green-tired-of-being-alone/",
+   "url": "https://musicofthe70s.net/blog/songs/best-of-my-love/",
    "feed": "70s-songs",
-   "title": "Al Green Tired of Being Alone: The Fifth-Try Hit",
-   "description": "Al Green Tired of Being Alone reached number 11 in 1971, but four earlier singles from the same album missed first. The real writing and chart story.",
-   "image": "https://musicofthe70s.net/pins/al-green-tired-of-being-alone.jpg",
-   "bytes": 208188,
+   "title": "Best of My Love: The Number One the Eagles Didn't Want",
+   "description": "Best of My Love gave the Eagles their first number one in 1975, a soft country ballad the band and their own label almost buried first.",
+   "image": "https://musicofthe70s.net/pins/best-of-my-love.jpg",
+   "bytes": 183154,
    "release": "2027-02-21",
    "kind": "backlog",
    "published": "2026-09-07"
@@ -1737,12 +1737,12 @@
    "published": "2026-08-27"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/abba-knowing-me-knowing-you/",
+   "url": "https://musicofthe70s.net/blog/songs/al-green-tired-of-being-alone/",
    "feed": "70s-songs",
-   "title": "ABBA Knowing Me Knowing You: A #1 in Five Countries",
-   "description": "ABBA Knowing Me Knowing You topped the charts in five countries in 1977, but stalled at number 14 in the US. The real chart and studio story.",
-   "image": "https://musicofthe70s.net/pins/abba-knowing-me-knowing-you.jpg",
-   "bytes": 177496,
+   "title": "Al Green Tired of Being Alone: The Fifth-Try Hit",
+   "description": "Al Green Tired of Being Alone reached number 11 in 1971, but four earlier singles from the same album missed first. The real writing and chart story.",
+   "image": "https://musicofthe70s.net/pins/al-green-tired-of-being-alone.jpg",
+   "bytes": 208188,
    "release": "2027-02-22",
    "kind": "backlog",
    "published": "2026-09-07"
@@ -1759,15 +1759,15 @@
    "published": "2026-08-25"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/give-up-the-funk-parliament/",
+   "url": "https://musicofthe70s.net/blog/songs/abba-knowing-me-knowing-you/",
    "feed": "70s-songs",
-   "title": "Give Up the Funk Parliament: A Chorus Sampled 700+ Times",
-   "description": "Give up the funk Parliament turned a three-part jazz structure into a Gold single, then became one of hip-hop's most sampled tracks ever.",
-   "image": "https://musicofthe70s.net/pins/give-up-the-funk-parliament.jpg",
-   "bytes": 187382,
+   "title": "ABBA Knowing Me Knowing You: A #1 in Five Countries",
+   "description": "ABBA Knowing Me Knowing You topped the charts in five countries in 1977, but stalled at number 14 in the US. The real chart and studio story.",
+   "image": "https://musicofthe70s.net/pins/abba-knowing-me-knowing-you.jpg",
+   "bytes": 177496,
    "release": "2027-02-23",
    "kind": "backlog",
-   "published": "2026-09-06"
+   "published": "2026-09-07"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/carole-king/",
@@ -1781,15 +1781,15 @@
    "published": "2026-08-25"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/you-and-i-rick-james/",
+   "url": "https://musicofthe70s.net/blog/songs/give-up-the-funk-parliament/",
    "feed": "70s-songs",
-   "title": "You and I Rick James: Three Charts, One 8-Minute Song",
-   "description": "You and I Rick James recorded as an 8:04 studio jam, then cut to 3:08 for radio. It still hit the Hot 100, R&B, and disco charts at once.",
-   "image": "https://musicofthe70s.net/pins/you-and-i-rick-james.jpg",
-   "bytes": 170166,
+   "title": "Give Up the Funk Parliament: A Chorus Sampled 700+ Times",
+   "description": "Give up the funk Parliament turned a three-part jazz structure into a Gold single, then became one of hip-hop's most sampled tracks ever.",
+   "image": "https://musicofthe70s.net/pins/give-up-the-funk-parliament.jpg",
+   "bytes": 187382,
    "release": "2027-02-24",
    "kind": "backlog",
-   "published": "2026-09-05"
+   "published": "2026-09-06"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/dolly-parton/",
@@ -1803,15 +1803,15 @@
    "published": "2026-08-24"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/song-ymca/",
+   "url": "https://musicofthe70s.net/blog/songs/you-and-i-rick-james/",
    "feed": "70s-songs",
-   "title": "Y.M.C.A. by Village People: Who Wrote It and How High It Charted",
-   "description": "The YMCA song by Village People: who wrote it, the No. 2 US peak, the UK No. 1, where the arm dance began and the Registry honor.",
-   "image": "https://musicofthe70s.net/pins/song-ymca.jpg",
-   "bytes": 217149,
+   "title": "You and I Rick James: Three Charts, One 8-Minute Song",
+   "description": "You and I Rick James recorded as an 8:04 studio jam, then cut to 3:08 for radio. It still hit the Hot 100, R&B, and disco charts at once.",
+   "image": "https://musicofthe70s.net/pins/you-and-i-rick-james.jpg",
+   "bytes": 170166,
    "release": "2027-02-25",
    "kind": "backlog",
-   "published": "2026-09-04"
+   "published": "2026-09-05"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/stevie-wonder/",
@@ -1825,12 +1825,12 @@
    "published": "2026-08-23"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/james-brown-get-on-the-good-foot/",
+   "url": "https://musicofthe70s.net/blog/songs/song-ymca/",
    "feed": "70s-songs",
-   "title": "James Brown Get on the Good Foot: Birth of Breakdancing",
-   "description": "James Brown Get on the Good Foot hit #18 in 1972, went gold, and sparked the dance that became breakdancing. The real chart and dance history.",
-   "image": "https://musicofthe70s.net/pins/james-brown-get-on-the-good-foot.jpg",
-   "bytes": 238856,
+   "title": "Y.M.C.A. by Village People: Who Wrote It and How High It Charted",
+   "description": "The YMCA song by Village People: who wrote it, the No. 2 US peak, the UK No. 1, where the arm dance began and the Registry honor.",
+   "image": "https://musicofthe70s.net/pins/song-ymca.jpg",
+   "bytes": 217149,
    "release": "2027-02-26",
    "kind": "backlog",
    "published": "2026-09-04"
@@ -1847,12 +1847,12 @@
    "published": "2026-08-22"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/georgia-on-my-mind/",
+   "url": "https://musicofthe70s.net/blog/songs/james-brown-get-on-the-good-foot/",
    "feed": "70s-songs",
-   "title": "Georgia on My Mind: Willie Nelson's Surprise No. 1",
-   "description": "Georgia on My Mind gave Willie Nelson a country number one from an album Columbia didn't want him to make. Here's the real Stardust story.",
-   "image": "https://musicofthe70s.net/pins/georgia-on-my-mind.jpg",
-   "bytes": 214486,
+   "title": "James Brown Get on the Good Foot: Birth of Breakdancing",
+   "description": "James Brown Get on the Good Foot hit #18 in 1972, went gold, and sparked the dance that became breakdancing. The real chart and dance history.",
+   "image": "https://musicofthe70s.net/pins/james-brown-get-on-the-good-foot.jpg",
+   "bytes": 238856,
    "release": "2027-02-27",
    "kind": "backlog",
    "published": "2026-09-04"
@@ -1869,15 +1869,15 @@
    "published": "2026-08-21"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/superstition-stevie-wonder/",
+   "url": "https://musicofthe70s.net/blog/songs/georgia-on-my-mind/",
    "feed": "70s-songs",
-   "title": "Superstition Stevie Wonder: The Hit He Tried to Give Away",
-   "description": "Superstition Stevie Wonder wrote as a favor for Jeff Beck. Motown kept it instead, and it became his first Grammy-winning number one.",
-   "image": "https://musicofthe70s.net/pins/superstition-stevie-wonder.jpg",
-   "bytes": 215419,
+   "title": "Georgia on My Mind: Willie Nelson's Surprise No. 1",
+   "description": "Georgia on My Mind gave Willie Nelson a country number one from an album Columbia didn't want him to make. Here's the real Stardust story.",
+   "image": "https://musicofthe70s.net/pins/georgia-on-my-mind.jpg",
+   "bytes": 214486,
    "release": "2027-02-28",
    "kind": "backlog",
-   "published": "2026-09-03"
+   "published": "2026-09-04"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/benny-andersson/",
@@ -1891,12 +1891,12 @@
    "published": "2026-08-19"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/jolene/",
+   "url": "https://musicofthe70s.net/blog/songs/superstition-stevie-wonder/",
    "feed": "70s-songs",
-   "title": "Jolene: The Chart Record It Finally Broke, 52 Years Later",
-   "description": "Jolene peaked at #60 in 1974. Fifty-two years later, after Dolly Parton's death, it finally broke the Billboard Top 40.",
-   "image": "https://musicofthe70s.net/pins/jolene.jpg",
-   "bytes": 170727,
+   "title": "Superstition Stevie Wonder: The Hit He Tried to Give Away",
+   "description": "Superstition Stevie Wonder wrote as a favor for Jeff Beck. Motown kept it instead, and it became his first Grammy-winning number one.",
+   "image": "https://musicofthe70s.net/pins/superstition-stevie-wonder.jpg",
+   "bytes": 215419,
    "release": "2027-03-01",
    "kind": "backlog",
    "published": "2026-09-03"
@@ -1913,12 +1913,12 @@
    "published": "2026-08-18"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/carole-king-its-too-late/",
+   "url": "https://musicofthe70s.net/blog/songs/jolene/",
    "feed": "70s-songs",
-   "title": "Carole King It's Too Late: Written by a Total Stranger",
-   "description": "Carole King It's Too Late spent five weeks at number one in 1971, but a poet she barely knew wrote its breakup lyrics in a single day.",
-   "image": "https://musicofthe70s.net/pins/carole-king-its-too-late.jpg",
-   "bytes": 223744,
+   "title": "Jolene: The Chart Record It Finally Broke, 52 Years Later",
+   "description": "Jolene peaked at #60 in 1974. Fifty-two years later, after Dolly Parton's death, it finally broke the Billboard Top 40.",
+   "image": "https://musicofthe70s.net/pins/jolene.jpg",
+   "bytes": 170727,
    "release": "2027-03-02",
    "kind": "backlog",
    "published": "2026-09-03"
@@ -1935,12 +1935,12 @@
    "published": "2026-08-18"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/bad-bad-leroy-brown/",
+   "url": "https://musicofthe70s.net/blog/songs/carole-king-its-too-late/",
    "feed": "70s-songs",
-   "title": "Bad Bad Leroy Brown: The Only Number One Jim Croce Saw Hit",
-   "description": "Bad Bad Leroy Brown topped the Hot 100 for two weeks in July 1973, the only number one Jim Croce lived to see before his death that September.",
-   "image": "https://musicofthe70s.net/pins/bad-bad-leroy-brown.jpg",
-   "bytes": 237674,
+   "title": "Carole King It's Too Late: Written by a Total Stranger",
+   "description": "Carole King It's Too Late spent five weeks at number one in 1971, but a poet she barely knew wrote its breakup lyrics in a single day.",
+   "image": "https://musicofthe70s.net/pins/carole-king-its-too-late.jpg",
+   "bytes": 223744,
    "release": "2027-03-03",
    "kind": "backlog",
    "published": "2026-09-03"
@@ -1957,15 +1957,15 @@
    "published": "2026-08-17"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/whats-going-on-marvin-gaye/",
+   "url": "https://musicofthe70s.net/blog/songs/bad-bad-leroy-brown/",
    "feed": "70s-songs",
-   "title": "What's Going On Marvin Gaye: The Accidents That Made It",
-   "description": "What's Going On Marvin Gaye built into a classic began as a Four Tops reject. A warm-up sax take, a mixing slip, and a bassist on the floor did the rest.",
-   "image": "https://musicofthe70s.net/pins/whats-going-on-marvin-gaye.jpg",
-   "bytes": 226323,
+   "title": "Bad Bad Leroy Brown: The Only Number One Jim Croce Saw Hit",
+   "description": "Bad Bad Leroy Brown topped the Hot 100 for two weeks in July 1973, the only number one Jim Croce lived to see before his death that September.",
+   "image": "https://musicofthe70s.net/pins/bad-bad-leroy-brown.jpg",
+   "bytes": 237674,
    "release": "2027-03-04",
    "kind": "backlog",
-   "published": "2026-09-02"
+   "published": "2026-09-03"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/eagles-the-band/",
@@ -1979,12 +1979,12 @@
    "published": "2026-08-10"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/donna-summer-hot-stuff/",
+   "url": "https://musicofthe70s.net/blog/songs/whats-going-on-marvin-gaye/",
    "feed": "70s-songs",
-   "title": "Donna Summer Hot Stuff: The Rock Turn That Won a Grammy",
-   "description": "Donna Summer Hot Stuff hit number one, lost it to the Bee Gees, then took it back. The $35 guitar and Grammy story behind the 1979 disco-rock hit.",
-   "image": "https://musicofthe70s.net/pins/donna-summer-hot-stuff.jpg",
-   "bytes": 222502,
+   "title": "What's Going On Marvin Gaye: The Accidents That Made It",
+   "description": "What's Going On Marvin Gaye built into a classic began as a Four Tops reject. A warm-up sax take, a mixing slip, and a bassist on the floor did the rest.",
+   "image": "https://musicofthe70s.net/pins/whats-going-on-marvin-gaye.jpg",
+   "bytes": 226323,
    "release": "2027-03-05",
    "kind": "backlog",
    "published": "2026-09-02"
@@ -2012,15 +2012,15 @@
    "published": "2026-10-26"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/one-of-these-nights/",
+   "url": "https://musicofthe70s.net/blog/songs/donna-summer-hot-stuff/",
    "feed": "70s-songs",
-   "title": "One of These Nights: The Eagles' Turn Away From Country",
-   "description": "One of These Nights gave the Eagles a second number one and their first chart-topping album, then the lineup that recorded it fell apart.",
-   "image": "https://musicofthe70s.net/pins/one-of-these-nights.jpg",
-   "bytes": 225712,
+   "title": "Donna Summer Hot Stuff: The Rock Turn That Won a Grammy",
+   "description": "Donna Summer Hot Stuff hit number one, lost it to the Bee Gees, then took it back. The $35 guitar and Grammy story behind the 1979 disco-rock hit.",
+   "image": "https://musicofthe70s.net/pins/donna-summer-hot-stuff.jpg",
+   "bytes": 222502,
    "release": "2027-03-06",
    "kind": "backlog",
-   "published": "2026-09-01"
+   "published": "2026-09-02"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/queen-freddie-mercury/",
@@ -2034,12 +2034,12 @@
    "published": "2026-08-09"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/killer-queen/",
+   "url": "https://musicofthe70s.net/blog/songs/one-of-these-nights/",
    "feed": "70s-songs",
-   "title": "Killer Queen: Freddie Mercury's First Real US Hit",
-   "description": "Killer Queen was Freddie Mercury's deliberate bid for a pop hit, a call girl character study that finally broke Queen in America.",
-   "image": "https://musicofthe70s.net/pins/killer-queen.jpg",
-   "bytes": 178792,
+   "title": "One of These Nights: The Eagles' Turn Away From Country",
+   "description": "One of These Nights gave the Eagles a second number one and their first chart-topping album, then the lineup that recorded it fell apart.",
+   "image": "https://musicofthe70s.net/pins/one-of-these-nights.jpg",
+   "bytes": 225712,
    "release": "2027-03-07",
    "kind": "backlog",
    "published": "2026-09-01"
@@ -2056,12 +2056,12 @@
    "published": "2026-08-06"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/al-green-lets-stay-together/",
+   "url": "https://musicofthe70s.net/blog/songs/killer-queen/",
    "feed": "70s-songs",
-   "title": "Al Green Let's Stay Together: The Song He Didn't Want to Cut",
-   "description": "Al Green Let's Stay Together topped the pop chart for one week and the soul chart for nine. Green argued for two days before he would record it.",
-   "image": "https://musicofthe70s.net/pins/al-green-lets-stay-together.jpg",
-   "bytes": 175914,
+   "title": "Killer Queen: Freddie Mercury's First Real US Hit",
+   "description": "Killer Queen was Freddie Mercury's deliberate bid for a pop hit, a call girl character study that finally broke Queen in America.",
+   "image": "https://musicofthe70s.net/pins/killer-queen.jpg",
+   "bytes": 178792,
    "release": "2027-03-08",
    "kind": "backlog",
    "published": "2026-09-01"
@@ -2078,15 +2078,15 @@
    "published": "2026-08-06"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/how-can-you-mend-a-broken-heart/",
+   "url": "https://musicofthe70s.net/blog/songs/al-green-lets-stay-together/",
    "feed": "70s-songs",
-   "title": "How Can You Mend a Broken Heart: Written in Under an Hour",
-   "description": "How Can You Mend a Broken Heart, the Bee Gees' first US number one, was written in an hour and never even charted in Britain.",
-   "image": "https://musicofthe70s.net/pins/how-can-you-mend-a-broken-heart.jpg",
-   "bytes": 186461,
+   "title": "Al Green Let's Stay Together: The Song He Didn't Want to Cut",
+   "description": "Al Green Let's Stay Together topped the pop chart for one week and the soul chart for nine. Green argued for two days before he would record it.",
+   "image": "https://musicofthe70s.net/pins/al-green-lets-stay-together.jpg",
+   "bytes": 175914,
    "release": "2027-03-09",
    "kind": "backlog",
-   "published": "2026-08-31"
+   "published": "2026-09-01"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/james-brown/",
@@ -2100,12 +2100,12 @@
    "published": "2026-08-06"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/abba-waterloo/",
+   "url": "https://musicofthe70s.net/blog/songs/how-can-you-mend-a-broken-heart/",
    "feed": "70s-songs",
-   "title": "ABBA Waterloo: The Song Written to Win, Not to Chart",
-   "description": "The real story behind ABBA Waterloo: the scrapped title, the tax law behind the costumes, and the Eurovision rule that let them sing in English.",
-   "image": "https://musicofthe70s.net/pins/abba-waterloo.jpg",
-   "bytes": 218780,
+   "title": "How Can You Mend a Broken Heart: Written in Under an Hour",
+   "description": "How Can You Mend a Broken Heart, the Bee Gees' first US number one, was written in an hour and never even charted in Britain.",
+   "image": "https://musicofthe70s.net/pins/how-can-you-mend-a-broken-heart.jpg",
+   "bytes": 186461,
    "release": "2027-03-10",
    "kind": "backlog",
    "published": "2026-08-31"
@@ -2122,15 +2122,15 @@
    "published": "2026-08-06"
   },
   {
-   "url": "https://musicofthe70s.net/blog/songs/stayin-alive/",
+   "url": "https://musicofthe70s.net/blog/songs/abba-waterloo/",
    "feed": "70s-songs",
-   "title": "Stayin Alive: Built on a Magazine Story That Was Fake",
-   "description": "Stayin alive was written for a movie based on a magazine article its own writer later admitted he made up. Now doctors use it to teach CPR.",
-   "image": "https://musicofthe70s.net/pins/stayin-alive.jpg",
-   "bytes": 173677,
+   "title": "ABBA Waterloo: The Song Written to Win, Not to Chart",
+   "description": "The real story behind ABBA Waterloo: the scrapped title, the tax law behind the costumes, and the Eurovision rule that let them sing in English.",
+   "image": "https://musicofthe70s.net/pins/abba-waterloo.jpg",
+   "bytes": 218780,
    "release": "2027-03-11",
    "kind": "backlog",
-   "published": "2026-08-28"
+   "published": "2026-08-31"
   },
   {
    "url": "https://musicofthe70s.net/blog/artists/bee-gees/",
@@ -2144,13 +2144,24 @@
    "published": "2026-07-26"
   },
   {
+   "url": "https://musicofthe70s.net/blog/songs/stayin-alive/",
+   "feed": "70s-songs",
+   "title": "Stayin Alive: Built on a Magazine Story That Was Fake",
+   "description": "Stayin alive was written for a movie based on a magazine article its own writer later admitted he made up. Now doctors use it to teach CPR.",
+   "image": "https://musicofthe70s.net/pins/stayin-alive.jpg",
+   "bytes": 173677,
+   "release": "2027-03-12",
+   "kind": "backlog",
+   "published": "2026-08-28"
+  },
+  {
    "url": "https://musicofthe70s.net/blog/songs/seasons-in-the-sun/",
    "feed": "70s-songs",
    "title": "Seasons in the Sun: The Beach Boys Killed It First",
    "description": "Seasons in the sun started as a dark French song about a dying, betrayed man. The Beach Boys recorded it, scrapped it, and called it too wimpy to keep.",
    "image": "https://musicofthe70s.net/pins/seasons-in-the-sun.jpg",
    "bytes": 167004,
-   "release": "2027-03-12",
+   "release": "2027-03-13",
    "kind": "backlog",
    "published": "2026-08-28"
   },
@@ -2161,7 +2172,7 @@
    "description": "I will survive was a B-side the label refused to push, written by a songwriter who'd just been fired, recorded by a singer healing from spinal surgery.",
    "image": "https://musicofthe70s.net/pins/i-will-survive.jpg",
    "bytes": 219162,
-   "release": "2027-03-13",
+   "release": "2027-03-14",
    "kind": "backlog",
    "published": "2026-08-28"
   },
@@ -2172,7 +2183,7 @@
    "description": "Bridge over troubled water hit #1 for six weeks in 1970. Paul Simon borrowed its title from a gospel song, then paid the singer $1,000 for it.",
    "image": "https://musicofthe70s.net/pins/bridge-over-troubled-water.jpg",
    "bytes": 188644,
-   "release": "2027-03-14",
+   "release": "2027-03-15",
    "kind": "backlog",
    "published": "2026-08-28"
   },
@@ -2183,7 +2194,7 @@
    "description": "The real story behind We Will Rock You: the crowd that inspired it, the drum-riser recording trick, and how Queen built rock's biggest stadium chant.",
    "image": "https://musicofthe70s.net/pins/we-will-rock-you.jpg",
    "bytes": 189148,
-   "release": "2027-03-15",
+   "release": "2027-03-16",
    "kind": "backlog",
    "published": "2026-08-23"
   },
@@ -2194,7 +2205,7 @@
    "description": "Gimme Gimme Gimme hit number one in five countries in 1979. Atlantic Records canceled its US single release outright. Here's the real reason why.",
    "image": "https://musicofthe70s.net/pins/gimme-gimme-gimme.jpg",
    "bytes": 191451,
-   "release": "2027-03-16",
+   "release": "2027-03-17",
    "kind": "backlog",
    "published": "2026-08-20"
   },
@@ -2205,7 +2216,7 @@
    "description": "Take it easy started as Jackson Browne's unfinished song. Glenn Frey completed it, and one line built a real park in Winslow, Arizona.",
    "image": "https://musicofthe70s.net/pins/take-it-easy.jpg",
    "bytes": 155775,
-   "release": "2027-03-17",
+   "release": "2027-03-18",
    "kind": "backlog",
    "published": "2026-08-16"
   },
@@ -2216,7 +2227,7 @@
    "description": "The mamma mia song almost went to another band, then knocked Bohemian Rhapsody off the UK's number one spot. Its real US peak tells a different story.",
    "image": "https://musicofthe70s.net/pins/mamma-mia-song.jpg",
    "bytes": 238471,
-   "release": "2027-03-18",
+   "release": "2027-03-19",
    "kind": "backlog",
    "published": "2026-08-16"
   },
@@ -2227,7 +2238,7 @@
    "description": "Discover the real story behind Hotel California: what Don Henley actually says it means, and why the Satanism theories are wrong.",
    "image": "https://musicofthe70s.net/pins/hotel-california.jpg",
    "bytes": 226303,
-   "release": "2027-03-19",
+   "release": "2027-03-20",
    "kind": "backlog",
    "published": "2026-08-08"
   },
@@ -2238,7 +2249,7 @@
    "description": "Discover the real story behind Dancing Queen: the secret royal wedding premiere, the year-long wait, and how it became ABBA's only US #1.",
    "image": "https://musicofthe70s.net/pins/dancing-queen.jpg",
    "bytes": 251456,
-   "release": "2027-03-20",
+   "release": "2027-03-21",
    "kind": "backlog",
    "published": "2026-08-08"
   },
@@ -2249,7 +2260,7 @@
    "description": "Discover the real story behind Don McLean American Pie: the 1959 plane crash, the joke he told for decades, and what he finally revealed.",
    "image": "https://musicofthe70s.net/pins/don-mclean-american-pie.jpg",
    "bytes": 190031,
-   "release": "2027-03-21",
+   "release": "2027-03-22",
    "kind": "backlog",
    "published": "2026-08-07"
   },
@@ -2260,7 +2271,7 @@
    "description": "Discover the real story behind Bohemian Rhapsody: the label that refused it, the DJ who leaked it, and the four hours that made the video.",
    "image": "https://musicofthe70s.net/pins/bohemian-rhapsody.jpg",
    "bytes": 194099,
-   "release": "2027-03-22",
+   "release": "2027-03-23",
    "kind": "backlog",
    "published": "2026-08-07"
   },
@@ -2271,7 +2282,7 @@
    "description": "Discover the top songs of 1979, from The Knack's chart-topping My Sharona to Donna Summer's record four hits on the year's biggest chart.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1979.jpg",
    "bytes": 237262,
-   "release": "2027-03-23",
+   "release": "2027-03-24",
    "kind": "backlog",
    "published": "2026-08-06"
   },
@@ -2282,7 +2293,7 @@
    "description": "Discover the top songs of 1978, from Andy Gibb's chart-topping Shadow Dancing to the Bee Gees' three-song sweep of the year's biggest hits.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1978.jpg",
    "bytes": 244912,
-   "release": "2027-03-24",
+   "release": "2027-03-25",
    "kind": "backlog",
    "published": "2026-08-05"
   },
@@ -2293,7 +2304,7 @@
    "description": "The top songs of 1977 crowned Rod Stewart at #1, while Fleetwood Mac and Leo Sayer landed three hits and Star Wars charted in two versions.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1977.jpg",
    "bytes": 268754,
-   "release": "2027-03-25",
+   "release": "2027-03-26",
    "kind": "backlog",
    "published": "2026-08-03"
   },
@@ -2304,7 +2315,7 @@
    "description": "The top songs of 1976 ranked Wings and Elton John at #1 and #2, while disco, live albums, and novelty hits filled out a wildly eclectic year-end chart.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1976.jpg",
    "bytes": 202747,
-   "release": "2027-03-26",
+   "release": "2027-03-27",
    "kind": "backlog",
    "published": "2026-08-03"
   },
@@ -2315,7 +2326,7 @@
    "description": "Discover the top songs of 1975, from Captain & Tennille's Grammy-winning #1 hit to the year Elton John placed more songs than any other artist.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1975.jpg",
    "bytes": 270029,
-   "release": "2027-03-27",
+   "release": "2027-03-28",
    "kind": "backlog",
    "published": "2026-08-02"
   },
@@ -2326,7 +2337,7 @@
    "description": "Discover the top songs of 1974, from Barbra Streisand's Oscar-winning movie theme to a year packed with artists landing three hits apiece.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1974.jpg",
    "bytes": 199185,
-   "release": "2027-03-28",
+   "release": "2027-03-29",
    "kind": "backlog",
    "published": "2026-08-01"
   },
@@ -2337,7 +2348,7 @@
    "description": "Discover the top songs of 1973, from Tony Orlando and Dawn's chart-topping hit to the year Stevie Wonder and War each landed three songs apiece.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1973.jpg",
    "bytes": 245190,
-   "release": "2027-03-29",
+   "release": "2027-03-30",
    "kind": "backlog",
    "published": "2026-07-31"
   },
@@ -2348,7 +2359,7 @@
    "description": "Discover the top songs of 1972, from Roberta Flack's chart-topping ballad to Al Green's record year and the decade's strangest chart quirk.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1972.jpg",
    "bytes": 235513,
-   "release": "2027-03-30",
+   "release": "2027-03-31",
    "kind": "backlog",
    "published": "2026-07-30"
   },
@@ -2359,7 +2370,7 @@
    "description": "Discover the top songs of 1971, from Three Dog Night's chart-topping hit to the Carpenters' record year and soul music's commercial breakthrough.",
    "image": "https://musicofthe70s.net/pins/top-songs-of-1971.jpg",
    "bytes": 240883,
-   "release": "2027-03-31",
+   "release": "2027-04-01",
    "kind": "backlog",
    "published": "2026-07-29"
   },
@@ -2370,20 +2381,9 @@
    "description": "70s songs ranked by the Billboard year-end chart: the 100 biggest hits from 1970 to 1979, plus every song story and playlist on this site.",
    "image": "https://musicofthe70s.net/pins/best-songs-of-the-70s.jpg",
    "bytes": 219025,
-   "release": "2027-04-01",
-   "kind": "backlog",
-   "published": "2026-07-26"
-  },
-  {
-   "url": "https://musicofthe70s.net/blog/years/top-songs-of-1970/",
-   "feed": "70s-songs",
-   "title": "Top Songs of 1970: The Billboard Year-End Hot 100 Countdown",
-   "description": "See the top songs of 1970 from Billboard's Year-End Hot 100: Simon & Garfunkel's number one hit, the Jackson 5's record year, and the full top 20.",
-   "image": "https://musicofthe70s.net/pins/top-songs-of-1970.jpg",
-   "bytes": 228887,
    "release": "2027-04-02",
    "kind": "backlog",
-   "published": "2026-07-24"
+   "published": "2026-07-26"
   },
   {
    "url": "https://musicofthe70s.net/blog/trivia/april-17-in-music-history/",
@@ -2395,6 +2395,17 @@
    "release": "2027-04-03",
    "kind": "date",
    "published": "2026-10-27"
+  },
+  {
+   "url": "https://musicofthe70s.net/blog/years/top-songs-of-1970/",
+   "feed": "70s-songs",
+   "title": "Top Songs of 1970: The Billboard Year-End Hot 100 Countdown",
+   "description": "See the top songs of 1970 from Billboard's Year-End Hot 100: Simon & Garfunkel's number one hit, the Jackson 5's record year, and the full top 20.",
+   "image": "https://musicofthe70s.net/pins/top-songs-of-1970.jpg",
+   "bytes": 228887,
+   "release": "2027-04-03",
+   "kind": "backlog",
+   "published": "2026-07-24"
   },
   {
    "url": "https://musicofthe70s.net/blog/trivia/may-1-in-music-history/",

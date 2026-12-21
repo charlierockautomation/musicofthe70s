@@ -578,6 +578,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/deep-purple-songs/index.html": {
+      "type": "band",
+      "keyword": "deep purple songs",
+      "subject": "Deep Purple",
+      "secondary": [
+        "deep purple greatest hits",
+        "best deep purple songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
