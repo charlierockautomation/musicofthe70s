@@ -567,6 +567,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/toto-songs/index.html": {
+      "type": "band",
+      "keyword": "toto songs",
+      "subject": "Toto",
+      "secondary": [
+        "toto band songs",
+        "best toto songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
