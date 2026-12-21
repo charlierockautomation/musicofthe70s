@@ -9,3 +9,11 @@ python3 scripts/check_standard.py --staged || {
   echo "pre-commit: Article Standard gate FAILED, commit refused (scripts/check_standard.py)." >&2
   exit 1
 }
+# Pinterest gate (pins + slow-release schedule + feeds): only when a commit touches pages,
+# the sitemap, pins, the schedule or the feed function.
+if git diff --cached --name-only | grep -qE '^(blog/|pages/|radio/|index\.html|sitemap\.xml|pins/|functions/|scripts/pinterest|scripts/check_pinterest)'; then
+  python3 scripts/check_pinterest.py || {
+    echo "pre-commit: Pinterest gate FAILED, commit refused (scripts/check_pinterest.py)." >&2
+    exit 1
+  }
+fi
