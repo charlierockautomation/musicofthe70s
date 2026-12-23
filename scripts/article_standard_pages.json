@@ -600,6 +600,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/supertramp-songs/index.html": {
+      "type": "band",
+      "keyword": "supertramp songs",
+      "subject": "Supertramp",
+      "secondary": [
+        "supertramp greatest hits",
+        "best supertramp songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }

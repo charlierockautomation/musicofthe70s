@@ -40,7 +40,9 @@ def run(cmd, timeout=60):
 
 
 def git_first_add_map():
-    r = run(["git", "log", "--diff-filter=A", "--name-only", "--format=@%as"], timeout=120)
+    # --no-renames: a page that git sees as renamed is otherwise not an "A" entry, its add date is lost
+    # and the lookup falls back to today, which flags an old page as newly added after the deploy
+    r = run(["git", "log", "--no-renames", "--diff-filter=A", "--name-only", "--format=@%as"], timeout=120)
     m, cur = {}, None
     for line in r.stdout.splitlines():
         if line.startswith("@"):
