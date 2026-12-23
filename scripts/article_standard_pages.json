@@ -622,6 +622,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/genesis-songs/index.html": {
+      "type": "band",
+      "keyword": "genesis songs",
+      "subject": "Genesis",
+      "secondary": [
+        "genesis band songs",
+        "best genesis songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
