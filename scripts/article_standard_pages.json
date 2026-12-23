@@ -611,6 +611,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/ambrosia-songs/index.html": {
+      "type": "band",
+      "keyword": "ambrosia songs",
+      "subject": "Ambrosia",
+      "secondary": [
+        "ambrosia band songs",
+        "ambrosia band"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
