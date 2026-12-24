@@ -644,6 +644,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/commodores-songs/index.html": {
+      "type": "band",
+      "keyword": "commodores songs",
+      "subject": "Commodores",
+      "secondary": [
+        "best commodores songs",
+        "commodores greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
