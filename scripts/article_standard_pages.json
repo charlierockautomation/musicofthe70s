@@ -679,6 +679,18 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/kansas-songs/index.html": {
+      "type": "band",
+      "keyword": "kansas songs",
+      "subject": "Kansas",
+      "secondary": [
+        "kansas band songs",
+        "kansas greatest hits",
+        "best kansas songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
