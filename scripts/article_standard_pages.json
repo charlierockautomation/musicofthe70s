@@ -655,6 +655,18 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/grand-funk-railroad-songs/index.html": {
+      "type": "band",
+      "keyword": "grand funk railroad songs",
+      "subject": "Grand Funk Railroad",
+      "secondary": [
+        "grand funk songs",
+        "grand funk railroad greatest hits",
+        "best grand funk railroad songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
