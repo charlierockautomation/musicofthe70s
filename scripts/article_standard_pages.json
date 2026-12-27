@@ -691,6 +691,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/heatwave-songs/index.html": {
+      "type": "band",
+      "keyword": "heatwave songs",
+      "subject": "Heatwave",
+      "secondary": [
+        "heatwave band",
+        "heatwave greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
