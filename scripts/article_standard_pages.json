@@ -702,6 +702,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/yes-songs/index.html": {
+      "type": "band",
+      "keyword": "yes songs",
+      "subject": "Yes",
+      "secondary": [
+        "yes band songs",
+        "yes band"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
