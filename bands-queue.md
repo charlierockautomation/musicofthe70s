@@ -61,7 +61,7 @@ Each new page links down to every song story already on the site for that act, a
 | 43 | The Guess Who | 9,900 (US/CA/UK 9,900 / 2,400 / 110; name 27,100) | 453 | Rock | Not a Check name row. 1970-75 page: 85 tracks from nine studio albums plus the non-album singles Albert Flasher and Broken, 85/85 play (The Guess Who channel), 15 Hot 100 entries, American Woman No. 1; Wheatfield Soul and Canned Wheat (1969), Live at the Paramount and The Way They Were outside the page | the guess who songs | LIVE 2026-12-26 (486b720) |
 | 44 | Kansas | 9,900 (US/CA/UK 9,900 / 480 / 210; name `kansas` 368,000 is the state) | 821 | Prog rock | Name check passed 2026-12-26 (SERP for "kansas songs" is all band content: AI Overview lists Dust in the Wind and Carry On Wayward Son; organics are Spotify, YouTube, Wikipedia song category, Ultimate Classic Rock, Genius). Floor cleared. 1974-79 page: 48 tracks from six studio albums (Kansas to Monolith), 48/48 play (KANSAS channel), 6 Hot 100 entries, Dust in the Wind No. 6 and Carry On Wayward Son No. 11, no No. 1; Two for the Show (live), Audio-Visions (1980) onward outside the page | kansas songs | LIVE 2026-12-26 (d6a08ff) |
 | 45 | Yes | 9,900 |  | Prog rock | Check name; skipped after Kansas (same genre back to back), take it after a non-prog row | | queued |
-| 46 | Heatwave | 9,900 |  | Disco | Check name | | queued |
+| 46 | Heatwave | 9,900 |  | Disco | Check name | name check passed 2026-12-27 | LIVE 2026-12-27 (64b68a3) |
 | 47 | Bellamy Brothers | 8,100 |  | Country |  | | queued |
 | 48 | Four Tops | 8,100 | 444 | Soul |  | | queued |
 | 49 | Jethro Tull | 8,100 |  | Prog rock |  | | queued |
