@@ -29,6 +29,8 @@
 
 | Date | Page / queue row | Keyword | US | CA | UK | AI | Decision |
 |---|---|---|---|---|---|---|---|
+| 2026-12-27 | Yes Songs (bands row 45) | yes songs | 8,100 | 390 | 720 | 3,543 | focus keyword; name check passed (SERP all band content: Spotify, YouTube Music, Genius, Wikipedia category, Ultimate Classic Rock, Songfacts) |
+| 2026-12-27 | Yes Songs (bands row 45) | yes band songs | 880 | 320 | 720 | 35 | secondary; bare `yes` has no volume, `yes band` 14,800 US |
 
 ---
 
