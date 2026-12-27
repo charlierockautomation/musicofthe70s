@@ -667,6 +667,18 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/the-guess-who-songs/index.html": {
+      "type": "band",
+      "keyword": "the guess who songs",
+      "subject": "The Guess Who",
+      "secondary": [
+        "guess who songs",
+        "the guess who greatest hits",
+        "guess who band songs"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
