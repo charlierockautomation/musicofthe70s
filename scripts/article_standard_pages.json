@@ -713,6 +713,16 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/bellamy-brothers-songs/index.html": {
+      "type": "band",
+      "keyword": "bellamy brothers songs",
+      "subject": "The Bellamy Brothers",
+      "secondary": [
+        "bellamy brothers greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
