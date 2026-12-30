@@ -353,3 +353,13 @@ Content-gap check via WebSearch: current top results (Wikipedia, Songfacts, Ster
 
 2026-10-24 | 70s Road Trip Songs (6F #3, LIVE) | Focus keyword `70s road trip songs` 50/mo, KD low (DataForSEO 2026-10-24). Never used as another live post's focus keyword. SERP gap check 2026-10-24: results are Spotify/Apple/Deezer/YouTube playlists plus one 2018 editorial list, no chart-checked playable page, so built rather than folded. Angle: songs tagged drive, none repeating on Party/Dance/Love pages, story lines computed from hot100_weekly.json and year-end neighbours.
 2026-10-25 | 70s Slow Songs (6F #4, LIVE) | Focus keyword `70s slow songs` 390/mo (DataForSEO US). Never used as another live post's focus keyword. SERP gap check 2026-10-25: Spotify playlists, YouTube mixes, Smooth Radio and Grunge lists, no chart-checked playable page, so built rather than folded into Love Songs. Angle: 30 ballads tagged chill/reflect, 3 per year, none repeating on Party/Dance/Love/Road Trip pages; "slow" is editorial since the data has no BPM field.
+
+## Pruned from Pull Log table 2026-12-23
+| 2026-11-09 | B11 Chicago (variant) | chicago band songs | ~260 clickstream | | | | retired as focus keyword |
+| 2026-12-09 | bands-queue 18 Kiss /blog/artists/kiss-songs/ | kiss songs | 18,100 | 1,000 | 1,600 | 10,447 | confirmed focus keyword; name check passed (SERP all band content; CA/UK supplied by Charlie); name "kiss" 368,000 US navigational |
+| 2026-12-09 | bands-queue 18 Kiss (variant) | kiss band songs | 1,300 | 590 | 880 | 57 | secondary only |
+| 2026-12-09 | bands-queue 19 Rush /blog/artists/rush-songs/ | rush songs | 22,200 | 2,900 | 1,900 | 6,929 | confirmed focus keyword; name check passed (SERP all band content) |
+| 2026-12-16 | bands-queue 25 Temptations /blog/artists/temptations-songs/ | temptations songs | 18,100 | 260 | 1,900 | 1,865 | confirmed focus keyword; KD 20; name "the temptations" 74,000 US navigational |
+| 2026-12-16 | bands-queue 25 Temptations (variant) | the temptations songs | 2,400 | 390 | 1,300 | 1,865 | secondary only; KD 19 |
+
+2026-10-24 | This Week in Music History: October 24 (6G post 1, LIVE) | Focus keyword `this week in music history` 140/mo, low competition (DataForSEO Google Ads US, 2026-10-24). `this week in 1970s music` and `this week in 70s music` returned no data; Charlie chose the 140/mo phrase. Never used as another live post's focus keyword. Angle: weekly Hot 100 number one for the chart week containing Oct 24, 1970 to 1979, run position computed from hot100_weekly.json, one Wikipedia-verified fact per song.
