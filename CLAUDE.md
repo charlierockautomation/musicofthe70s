@@ -25,7 +25,7 @@ Also `python3 scripts/check_pinterest.py` (must print PASS; run build_pins.py th
 Also `python3 scripts/check_standard.py --registered` (must print PASS; every new or upgraded page meets
 the Article Standard, article-standard skill; a new page must be registered in
 scripts/article_standard_pages.json first) and `python3 scripts/check_standard.py --site` (no
-classicrockartists.com link anywhere). The git pre-commit hook (scripts/hooks/pre-commit, installed in
+classicrockartists.com or trendingsongsnow.com link anywhere). The git pre-commit hook (scripts/hooks/pre-commit, installed in
 .git/hooks) refuses a failing commit; never bypass it with --no-verify.
 Must print PASS before
 anything is committed. Full step-by-step sequence: publishing-workflow skill.

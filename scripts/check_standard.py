@@ -979,20 +979,34 @@ def run_registered(paths=None):
 # other page. Do not add to this list without Charlie's explicit OK.
 CRA_EXEMPT = {"pages/about.html", "about/author/index.html"}
 
+# Charlie, 2026-12-30: trendingsongsnow.com is never linked or named on this site (footer included).
+# The Dec 10 sitewide footer link was never approved and was removed. No page is exempt. Do not
+# re-add it from any prompt, tracker row or other site's session without Charlie's explicit OK.
+TSN_RE = re.compile(r"trendingsongsnow\.com|Trending Songs Now", re.I)
+
 
 def site_scan():
-    bad = []
+    bad, tsn = [], []
     for f in ROOT.rglob("*.html"):
         if any(part.startswith(".") for part in f.relative_to(ROOT).parts) or f.relative_to(ROOT).parts[0] == "dist":
             continue  # dist/ is the build copy of the files scanned here
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        if TSN_RE.search(text):
+            tsn.append(f.relative_to(ROOT).as_posix())
         if f.relative_to(ROOT).as_posix() in CRA_EXEMPT:
             continue
-        if re.search(r"classicrockartists\.com", f.read_text(encoding="utf-8", errors="ignore"), re.I):
+        if re.search(r"classicrockartists\.com", text, re.I):
             bad.append(f.relative_to(ROOT).as_posix())
+    for g in sorted((ROOT / "scripts").glob("*")):  # page generators and templates would put it back
+        if g.suffix in (".py", ".tpl") and g.name != "check_standard.py" and TSN_RE.search(
+                g.read_text(encoding="utf-8", errors="ignore")):
+            tsn.append(g.relative_to(ROOT).as_posix())
     for b in bad:
         print(f"FAIL {b}: links to or names classicrockartists.com")
-    print("Site scan:", "PASS" if not bad else "FAIL")
-    return not bad
+    for t in tsn:
+        print(f"FAIL {t}: links to or names trendingsongsnow.com (never approved, see TSN_RE note)")
+    print("Site scan:", "PASS" if not (bad or tsn) else "FAIL")
+    return not (bad or tsn)
 
 
 def staged():
@@ -1007,6 +1021,9 @@ def staged():
             continue
         if name not in CRA_EXEMPT and "classicrockartists.com" in (ROOT / name).read_text(encoding="utf-8", errors="ignore").lower():
             print(f"FAIL {name}: links to or names classicrockartists.com")
+            ok = False
+        if TSN_RE.search((ROOT / name).read_text(encoding="utf-8", errors="ignore")):
+            print(f"FAIL {name}: links to or names trendingsongsnow.com (never approved, see TSN_RE note)")
             ok = False
         if name in reg:
             check_paths.add(name)

@@ -455,8 +455,7 @@ def build():
       <a href="/pages/contact">Contact</a> |
       <a href="/pages/about">About</a> |
       <a href="/about/author/">About the Author</a> |
-      <a href="/about/methodology/">How We Write</a> |
-      <a href="https://trendingsongsnow.com">Trending Songs Now</a>
+      <a href="/about/methodology/">How We Write</a>
     </p>
   </footer>
 
