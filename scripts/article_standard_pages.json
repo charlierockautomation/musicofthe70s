@@ -733,6 +733,17 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/jethro-tull-songs/index.html": {
+      "type": "band",
+      "keyword": "jethro tull songs",
+      "subject": "Jethro Tull",
+      "secondary": [
+        "best jethro tull songs",
+        "jethro tull greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
