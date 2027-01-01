@@ -723,6 +723,16 @@
       ],
       "related_songs": [],
       "pillar": null
+    },
+    "blog/artists/four-tops-songs/index.html": {
+      "type": "band",
+      "keyword": "four tops songs",
+      "subject": "Four Tops",
+      "secondary": [
+        "four tops greatest hits"
+      ],
+      "related_songs": [],
+      "pillar": null
     }
   }
 }
